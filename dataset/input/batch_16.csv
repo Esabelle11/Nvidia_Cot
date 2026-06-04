@@ -1,0 +1,3593 @@
+id,prompt,answer,task_category
+c9168be9,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+lnb kanug qxna lnvx -> cat draws near cave
+bhx znyclno racqlxgg gxxg -> the magical princess sees
+dqcyhb kanug bhx gxlaxb dxm -> knight draws the secret key
+Now, decrypt the following text: ucpnak uacbxg rfbcfq",wizard writes potion,Text Cipher
+c91ba3ac,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+35.68 m becomes 32.68
+6.46 m becomes 5.92
+23.73 m becomes 21.73
+35.42 m becomes 32.44
+48.04 m becomes 44.00
+Now, convert the following measurement: 39.98 m",36.61,Decimal Math
+c922dbb4,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+:\*:@ = ""@"">
+>\*:# = #>>@
+<#+<: = <#<:
+Now, determine the result for: <&-:@",>@,Symbol/Keyboard Shift
+c92650e9,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+49 -> XLIX
+79 -> LXXIX
+93 -> XCIII
+Now, write the number 38 in the Wonderland numeral system.",XXXVIII,Roman Numerals
+c934ffa1,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+""#?)) = #|)""
+#&+\# = \!
+\""@\$ = &""
+Now, determine the result for: #""@""#",||,Symbol/Keyboard Shift
+c93a4fa1,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+wzjor uxjmrn mgr cwxd nroxrm -> alice writes the dark secret
+ujewxc jywajlrn whftr ownmzr -> wizard imagines above castle
+vxjlornn nrrn mgr obxjfbn nroxrm -> princess sees the curious secret
+mgr ozrtrx nmbcrlm cxwun -> the clever student draws
+nmbcrlm nrrn mgr ywajowz yjxxfx -> student sees the magical mirror
+Now, decrypt the following text: yfbnr jywajlrn mgr ujnr nmfxq",mouse imagines the wise story,Text Cipher
+c93fdc3a,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+tebbij qiiq drrj -> hatter sees door
+kngytb mjgbiq ajcqbep -> knight writes crystal
+kgny orwnd bti sjgytb orjiqb -> king found the bright forest
+kngytb ajiebiq gnqgdi feppic -> knight creates inside valley
+epgai djielq wndij xepeai -> alice dreams under palace
+Now, decrypt the following text: kgny mebatiq drrj",king watches door,Text Cipher
+c943ba5b,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+xpidzpj djpixps xzjvnmz airrph -> teacher creates through valley
+dix cusdvapjs uosucp rubjijh -> cat discovers inside library
+zixxpj wvrrves nocpj xvepj -> hatter follows under tower
+Now, decrypt the following text: xzp spdjpx zixxpj spps",the secret hatter sees,Text Cipher
+c9463bb4,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+&/+!# = &`%
+&!*!< = &)>?
+!?+<) = &`/
+!%->/ = )
+Now, determine the result for: /)*#<",)!!!,Symbol/Keyboard Shift
+c951be72,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+bkguw gebsgiwp bmlriv sbmvwi -> alice imagines around garden
+mbhhgc nbcudwp gi kghmbmq -> rabbit watches in library
+tmgiuwpp pcrvgwp ubpckw -> princess studies castle
+oigsdc vmbnp cdw urmglrp vllm -> knight draws the curious door
+crmckw nmgcwp zlmwpc -> turtle writes forest
+Now, decrypt the following text: vmbsli wytklmwp bhlaw elricbgi",dragon explores above mountain,Text Cipher
+c953db00,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+79 -> LXXIX
+48 -> XLVIII
+34 -> XXXIV
+11 -> XI
+44 -> XLIV
+Now, write the number 12 in the Wonderland numeral system.",XII,Roman Numerals
+c956a7f7,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+7.75 m becomes 12.44
+43.1 m becomes 69.21
+10.16 m becomes 16.31
+Now, convert the following measurement: 33.58 m",53.92,Decimal Math
+c95e023a,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+psr uolksp xvcar nzpesra -> the bright mouse watches
+xvcar worzxa zuvjr ezjr -> mouse dreams above cave
+imlksp apcwlra psr edrjro eoyapzd -> knight studies the clever crystal
+Now, decrypt the following text: psr wzoi ilmk eszara",the dark king chases,Text Cipher
+c96016ff,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+40.95 m becomes 47.98
+8.19 m becomes 9.60
+27.37 m becomes 32.07
+25.49 m becomes 29.86
+44.41 m becomes 52.03
+Now, convert the following measurement: 25.62 m",30.02,Decimal Math
+c964ad34,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+42 -> XLII
+84 -> LXXXIV
+10 -> X
+Now, write the number 20 in the Wonderland numeral system.",XX,Roman Numerals
+c9780577,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+|?-?@ = )`
+`{+|? = ]]`
+!\*`\ = !|??
+Now, determine the result for: \{+{|",)?,Symbol/Keyboard Shift
+c97896c2,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.29s, distance = 32.62 m
+For t = 1.8s, distance = 20.15 m
+For t = 2.95s, distance = 54.13 m
+For t = 1.19s, distance = 8.81 m
+Now, determine the falling distance for t = 1.94s given d = 0.5*g*t^2.",23.41,Decimal Math
+c987c34f,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11000000 -> 01100000
+10101100 -> 01010110
+10101111 -> 00010111
+00010000 -> 00001000
+11010100 -> 01101010
+11000111 -> 00000011
+01110101 -> 00011010
+01011011 -> 10001101
+01000101 -> 00000010
+
+Now, determine the output for: 10010011",10001001,Binary Logic
+c9892f7b,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+20.16 m becomes 38.80
+35.11 m becomes 67.58
+26.3 m becomes 50.62
+47.4 m becomes 91.23
+47.28 m becomes 91.00
+Now, convert the following measurement: 21.06 m",40.53,Decimal Math
+c9a63747,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+22.27 m becomes 16.31
+19.51 m becomes 14.29
+47.49 m becomes 34.79
+Now, convert the following measurement: 12.6 m",9.23,Decimal Math
+c9c26b92,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+48*71 = 8241
+53+24 = 87
+95+48 = 441
+26-83 = 42
+Now, determine the result for: 24*63",2151,Integer Math
+c9c5c755,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+72 -> LXXII
+59 -> LIX
+74 -> LXXIV
+77 -> LXXVII
+Now, write the number 42 in the Wonderland numeral system.",XLII,Roman Numerals
+c9d0a16d,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.7s, distance = 94.91 m
+For t = 4.49s, distance = 139.76 m
+For t = 4.27s, distance = 126.4 m
+For t = 3.91s, distance = 105.98 m
+Now, determine the falling distance for t = 4.0s given d = 0.5*g*t^2.",110.92,Decimal Math
+c9e16aff,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+$:+#] = ${
+}?-$( = ]<
+]}-:"" = <(
+Now, determine the result for: (]*]:",]:(],Symbol/Keyboard Shift
+c9e2bade,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+70 -> LXX
+90 -> XC
+57 -> LVII
+Now, write the number 71 in the Wonderland numeral system.",LXXI,Roman Numerals
+c9e7110a,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+34.72 m becomes 61.53
+7.48 m becomes 13.26
+46.67 m becomes 82.71
+42.97 m becomes 76.15
+37.66 m becomes 66.74
+Now, convert the following measurement: 13.6 m",24.10,Decimal Math
+c9e990de,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.69s, distance = 23.09 m
+For t = 1.17s, distance = 4.37 m
+For t = 3.06s, distance = 29.88 m
+For t = 2.38s, distance = 18.08 m
+Now, determine the falling distance for t = 1.01s given d = 0.5*g*t^2.",3.26,Decimal Math
+c9eac667,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+75 -> LXXV
+3 -> III
+15 -> XV
+Now, write the number 62 in the Wonderland numeral system.",LXII,Roman Numerals
+c9ed8124,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00100001 -> 01001000
+00001000 -> 00000010
+00000000 -> 00000000
+00011111 -> 11000111
+00000100 -> 00000001
+01100110 -> 10011001
+00100010 -> 10001000
+
+Now, determine the output for: 01001101",01010011,Binary Logic
+ca055f19,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+11 -> XI
+99 -> XCIX
+39 -> XXXIX
+2 -> II
+Now, write the number 36 in the Wonderland numeral system.",XXXVI,Roman Numerals
+ca09e0c5,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+57 -> LVII
+23 -> XXIII
+43 -> XLIII
+63 -> LXIII
+48 -> XLVIII
+Now, write the number 8 in the Wonderland numeral system.",VIII,Roman Numerals
+ca109b5e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+{#:`{ = !?^#
+^\:{[ = !&^?
+`\>{! = >??
+Now, determine the result for: !`%[^",?#?,Symbol/Keyboard Shift
+ca14582d,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01100011 -> 11110000
+01011011 -> 00000011
+01111100 -> 00111111
+10011110 -> 11010101
+01001101 -> 01001110
+11011101 -> 01100111
+11110000 -> 11101111
+11110111 -> 10010001
+00000110 -> 01101100
+
+Now, determine the output for: 01110100",10101111,Binary Logic
+ca1637ed,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+47.57 m becomes 55.39
+15.11 m becomes 17.59
+13.84 m becomes 16.11
+48.02 m becomes 55.91
+Now, convert the following measurement: 41.51 m",48.33,Decimal Math
+ca27fcab,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+12.22 m becomes 14.23
+44.52 m becomes 51.83
+10.75 m becomes 12.51
+Now, convert the following measurement: 8.15 m",9.49,Decimal Math
+ca28d400,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.53s, distance = 99.92 m
+For t = 4.88s, distance = 190.95 m
+For t = 3.35s, distance = 89.99 m
+For t = 2.25s, distance = 40.59 m
+Now, determine the falling distance for t = 2.14s given d = 0.5*g*t^2.",36.72,Decimal Math
+ca2bb5f5,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.6s, distance = 120.16 m
+For t = 3.01s, distance = 51.45 m
+For t = 2.59s, distance = 38.09 m
+For t = 4.54s, distance = 117.04 m
+For t = 4.97s, distance = 140.26 m
+Now, determine the falling distance for t = 1.37s given d = 0.5*g*t^2.",10.66,Decimal Math
+ca43107b,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+{?'#@ = [@!
+{!*#[ = @?^(
+?#*@[ = [?@%
+Now, determine the result for: {^}^|",?,Symbol/Keyboard Shift
+ca439170,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+74 -> LXXIV
+99 -> XCIX
+1 -> I
+Now, write the number 61 in the Wonderland numeral system.",LXI,Roman Numerals
+ca4d10f5,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.69s, distance = 9.47 m
+For t = 1.58s, distance = 8.28 m
+For t = 2.26s, distance = 16.93 m
+For t = 3.49s, distance = 40.38 m
+Now, determine the falling distance for t = 2.81s given d = 0.5*g*t^2.",26.18,Decimal Math
+ca529afc,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+31 -> XXXI
+23 -> XXIII
+53 -> LIII
+Now, write the number 89 in the Wonderland numeral system.",LXXXIX,Roman Numerals
+ca5db1c0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+^%-""` = ""|
+""@*?` = ?""^
+%@*`) = ""%""
+Now, determine the result for: (""-'|",^,Symbol/Keyboard Shift
+ca72b5b3,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00101000 -> 01010100
+10010100 -> 11101010
+00010001 -> 10001000
+00101011 -> 11011101
+10101010 -> 01010101
+01101000 -> 01110100
+00011010 -> 11011101
+00100100 -> 00110010
+
+Now, determine the output for: 11111011",11111101,Binary Logic
+ca7325ee,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.31s, distance = 21.42 m
+For t = 2.6s, distance = 27.13 m
+For t = 4.03s, distance = 65.18 m
+Now, determine the falling distance for t = 1.58s given d = 0.5*g*t^2.",10.02,Decimal Math
+ca7944ee,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+whukj mvjcwk lsklmj rhvjke -> mouse dreams inside forest
+eaj tuvlhuk aceejv keumljk -> the curious hatter studies
+eaj dvlzae cgltj rhgghfk -> the bright alice follows
+ivlstjkk keumljk usmjv rhvjke -> princess studies under forest
+eaj wczltcg mvczhs mlkthnjvk -> the magical dragon discovers
+Now, decrypt the following text: xlsz mvjcwk eavhuza nlggczj",king dreams through village,Text Cipher
+ca79b453,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+32.34 m becomes 46.81
+7.35 m becomes 10.64
+42.08 m becomes 60.91
+Now, convert the following measurement: 35.72 m",51.70,Decimal Math
+ca85809b,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+%&\[% = &#`#
+![>`@ = `&`
+`^>%# = ]]
+Now, determine the result for: &&\%[",%!^&,Symbol/Keyboard Shift
+ca8929f5,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+77!56 = 21!
+12@29 = 311
+87$61 = 7421
+28$09 = 9737
+Now, determine the result for: 94@54",49,Integer Math
+ca8d32e6,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11101101 -> 00101110
+01001100 -> 01101100
+10011000 -> 11011001
+01011000 -> 11101101
+10000100 -> 01011110
+11000011 -> 01101111
+10010100 -> 01011011
+10000111 -> 11111110
+
+Now, determine the output for: 11001110",10001100,Binary Logic
+ca9db731,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+24.51 m becomes 34.78
+14.88 m becomes 21.12
+27.73 m becomes 39.35
+36.38 m becomes 51.63
+Now, convert the following measurement: 25.61 m",36.34,Decimal Math
+cabc0445,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.09s, distance = 12.49 m
+For t = 3.77s, distance = 40.64 m
+For t = 3.95s, distance = 44.62 m
+Now, determine the falling distance for t = 2.64s given d = 0.5*g*t^2.",19.93,Decimal Math
+cacc0b56,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.29s, distance = 4.31 m
+For t = 4.77s, distance = 58.97 m
+For t = 4.12s, distance = 43.99 m
+Now, determine the falling distance for t = 4.3s given d = 0.5*g*t^2.",47.92,Decimal Math
+caccfafe,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+50 -> L
+4 -> IV
+60 -> LX
+27 -> XXVII
+Now, write the number 75 in the Wonderland numeral system.",LXXV,Roman Numerals
+cad363de,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+41 -> XLI
+94 -> XCIV
+33 -> XXXIII
+21 -> XXI
+49 -> XLIX
+Now, write the number 74 in the Wonderland numeral system.",LXXIV,Roman Numerals
+cad4b9a7,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+^^*""# = ""@['
+%""-@@ = -""%
+['*%"" = ""#'""
+?%*^"" = %^['
+Now, determine the result for: ?""*""(","#""^",Symbol/Keyboard Shift
+cad64a33,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.37s, distance = 17.8 m
+For t = 3.18s, distance = 95.89 m
+For t = 1.85s, distance = 32.45 m
+For t = 4.18s, distance = 165.67 m
+For t = 3.71s, distance = 130.51 m
+Now, determine the falling distance for t = 2.64s given d = 0.5*g*t^2.",66.09,Decimal Math
+cae68989,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+23 -> XXIII
+48 -> XLVIII
+71 -> LXXI
+57 -> LVII
+38 -> XXXVIII
+Now, write the number 83 in the Wonderland numeral system.",LXXXIII,Roman Numerals
+cae7a6bb,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+34.12 m becomes 27.64
+24.69 m becomes 20.00
+9.15 m becomes 7.41
+5.05 m becomes 4.09
+46.06 m becomes 37.32
+Now, convert the following measurement: 5.41 m",4.38,Decimal Math
+caf5574a,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.61s, distance = 182.12 m
+For t = 3.07s, distance = 80.77 m
+For t = 1.09s, distance = 10.18 m
+For t = 2.15s, distance = 39.61 m
+Now, determine the falling distance for t = 4.19s given d = 0.5*g*t^2.",150.45,Decimal Math
+caf7fbe3,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+40.34 m becomes 49.15
+37.09 m becomes 45.19
+43.34 m becomes 52.81
+28.14 m becomes 34.29
+Now, convert the following measurement: 34.42 m",41.94,Decimal Math
+caf8a95c,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+ipciky vcyfld iqy wekvyg xcbdifk -> turtle dreams the golden crystal
+cfrrzi uepgv zgdzvy ofkkyb -> rabbit found inside valley
+iqy jzdy apyyg dipvzyd -> the wise queen studies
+iqy xkyoyc dipvygi zlfwzgyd -> the clever student imagines
+Now, decrypt the following text: lepdy jcziyd lfh",mouse writes map,Text Cipher
+cb0a13b8,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+63 -> LXIII
+41 -> XLI
+78 -> LXXVIII
+69 -> LXIX
+Now, write the number 35 in the Wonderland numeral system.",XXXV,Roman Numerals
+cb0f3fc2,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.65s, distance = 10.97 m
+For t = 1.82s, distance = 13.35 m
+For t = 2.91s, distance = 34.13 m
+For t = 2.43s, distance = 23.8 m
+For t = 4.75s, distance = 90.94 m
+Now, determine the falling distance for t = 4.05s given d = 0.5*g*t^2.",66.11,Decimal Math
+cb11a232,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11101110 -> 11111111
+10101011 -> 11011101
+11101011 -> 01011101
+10011010 -> 10011011
+00111000 -> 10001111
+10011110 -> 00010011
+01011101 -> 11101111
+
+Now, determine the output for: 10011001",11111111,Binary Logic
+cb1a3a76,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+xscckq enslwl qnw cxkonq biqkif -> rabbit chases the bright potion
+qyxqtw kmsokfwl lqixa -> turtle imagines story
+qyxqtw enslwl qnw vsxh viix -> turtle chases the dark door
+Now, decrypt the following text: bxkfewll riyfv fwsx jkttsow",princess found near village,Text Cipher
+cb2035e1,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+rhvies odczkeob toie ciziwo -> wizard explores near palace
+xfo itwhotx bxysotx seoimb -> the ancient student dreams
+fixxoe lkyts toie xkroe -> hatter found near tower
+ahtn rixwfob aog -> king watches key
+Now, decrypt the following text: cehtwobb eoisb mheeke",princess reads mirror,Text Cipher
+cb239867,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00101011 -> 10101100
+10110010 -> 01001010
+00100000 -> 10000000
+00001011 -> 00100100
+01110110 -> 01011001
+11110001 -> 01001111
+10101111 -> 10101110
+
+Now, determine the output for: 11100000",10000011,Binary Logic
+cb288348,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+34.07 m becomes 57.99
+24.13 m becomes 41.07
+44.35 m becomes 75.49
+5.24 m becomes 8.92
+Now, convert the following measurement: 23.5 m",40.00,Decimal Math
+cb2d7718,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+27 -> XXVII
+60 -> LX
+1 -> I
+Now, write the number 52 in the Wonderland numeral system.",LII,Roman Numerals
+cb2fdb6b,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+17-95 = 21
+42+65 = 18
+08-36 = 71
+14+08 = 221
+Now, determine the result for: 08-53",54,Integer Math
+cb31384b,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00100000 -> 00000000
+00110000 -> 00000000
+01101011 -> 01100001
+01100001 -> 00100001
+11010111 -> 11100011
+10000011 -> 01100010
+11100000 -> 00000011
+10011001 -> 00100010
+00011111 -> 11100000
+
+Now, determine the output for: 00111001",00100000,Binary Logic
+cb32b049,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+6 -> VI
+59 -> LIX
+20 -> XX
+40 -> XL
+Now, write the number 52 in the Wonderland numeral system.",LII,Roman Numerals
+cb3317fe,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01111000 -> 11110000
+11011110 -> 10111101
+10100000 -> 01000001
+10011101 -> 10111011
+00000111 -> 10001110
+00110000 -> 01100000
+00110011 -> 11100110
+10011110 -> 00111101
+
+Now, determine the output for: 10010100",00101001,Binary Logic
+cb39720b,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+31.43 m becomes 28.11
+39.47 m becomes 35.30
+19.86 m becomes 17.76
+39.74 m becomes 35.54
+31.65 m becomes 28.31
+Now, convert the following measurement: 10.7 m",9.57,Decimal Math
+cb3a91d0,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+41 -> XLI
+18 -> XVIII
+10 -> X
+60 -> LX
+66 -> LXVI
+Now, write the number 24 in the Wonderland numeral system.",XXIV,Roman Numerals
+cb57aeca,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.22s, distance = 89.67 m
+For t = 4.63s, distance = 107.94 m
+For t = 4.93s, distance = 122.38 m
+For t = 2.63s, distance = 34.83 m
+Now, determine the falling distance for t = 2.45s given d = 0.5*g*t^2.",30.22,Decimal Math
+cb59c08c,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.35s, distance = 11.35 m
+For t = 3.52s, distance = 77.19 m
+For t = 3.94s, distance = 96.71 m
+Now, determine the falling distance for t = 4.25s given d = 0.5*g*t^2.",112.53,Decimal Math
+cb5ddb11,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101101 -> 00000001
+10010010 -> 00000000
+00011001 -> 00000000
+11001011 -> 01100010
+01111000 -> 00000000
+01010100 -> 00000001
+01110100 -> 00000001
+01101010 -> 00000000
+10100000 -> 00000000
+00101000 -> 00000000
+
+Now, determine the output for: 10000010",00000000,Binary Logic
+cb5e222e,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.99s, distance = 53.74 m
+For t = 3.24s, distance = 63.1 m
+For t = 3.74s, distance = 84.07 m
+For t = 4.4s, distance = 116.36 m
+For t = 2.14s, distance = 27.53 m
+Now, determine the falling distance for t = 2.23s given d = 0.5*g*t^2.",29.89,Decimal Math
+cb5fa22d,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+74&62 = 136
+36@81 = 2915
+83#45 = 38
+49#29 = 20
+Now, determine the result for: 88@91",8007,Integer Math
+cb7475e5,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+23.95 m becomes 42.94
+17.64 m becomes 31.62
+22.79 m becomes 40.86
+39.26 m becomes 70.38
+45.04 m becomes 80.75
+Now, convert the following measurement: 36.83 m",66.03,Decimal Math
+cb796a2b,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+67}40 = 27
+84}88 = 4
+44+85 = 129
+Now, determine the result for: 23+91",114,Integer Math
+cb7bb0d0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+?:-:@ = -@
+''-## = -[[
+!'-'@ = -@
+!$*[$ = @:[:
+>$-:[ = -'?
+Now, determine the result for: @>+[@",}!,Symbol/Keyboard Shift
+cb7bd3d2,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+%(-'! = -]]
+[%)(/ = %%
+]%&<% = [?<<
+Now, determine the result for: [()`'",[[?,Symbol/Keyboard Shift
+cb7c2230,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00100011 -> 00011000
+00000101 -> 00101000
+00011001 -> 11001000
+10110001 -> 10001001
+11011001 -> 11001000
+10110000 -> 10000001
+10011000 -> 11000000
+11000001 -> 00001000
+01110110 -> 10110000
+
+Now, determine the output for: 11010100",10100000,Binary Logic
+cb7ddf6a,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+72 -> LXXII
+37 -> XXXVII
+38 -> XXXVIII
+68 -> LXVIII
+30 -> XXX
+Now, write the number 51 in the Wonderland numeral system.",LI,Roman Numerals
+cb7e15f1,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+knsvg htwyd sy nsiekej -> alice found in library
+bxg vtntehwn knsvg pbwdsgp -> the colorful alice studies
+xkbbge zesbgp bxg dkel qkm -> hatter writes the dark map
+Now, decrypt the following text: bxg psnrge lysaxb degkqp",the silver knight dreams,Text Cipher
+cb811c6b,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+oeta vlzaebv ljb qevb uplepd -> bird studies the wise potion
+utedibvv itbklbv edveab vijppm -> princess creates inside school
+tkooel gpmmpqv ljb vemrbt vlptw -> rabbit follows the silver story
+utedibvv ijkvbv ljtpzxj ikvlmb -> princess chases through castle
+npzvb gpzda ljb vemrbt nettpt -> mouse found the silver mirror
+Now, decrypt the following text: cedx ijkvbv ljtpzxj evmkda",king chases through island,Text Cipher
+cb91b493,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+38 -> XXXVIII
+22 -> XXII
+95 -> XCV
+89 -> LXXXIX
+Now, write the number 29 in the Wonderland numeral system.",XXIX,Roman Numerals
+cb9af4ff,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+63 -> LXIII
+40 -> XL
+60 -> LX
+Now, write the number 3 in the Wonderland numeral system.",III,Roman Numerals
+cbab2a46,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+47.31 m becomes 81.56
+6.53 m becomes 11.26
+19.71 m becomes 33.98
+8.09 m becomes 13.95
+Now, convert the following measurement: 31.57 m",54.43,Decimal Math
+cbc82f91,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+qjx rbgxzy nvxgvc -> cat writes potion
+xpz ibgwpx pjxxzb kbjry -> the bright hatter draws
+rghjbk tvsck czjb qjyxuz -> wizard found near castle
+Now, decrypt the following text: xpz efyxzbgvsy mcgwpx kbjry",the mysterious knight draws,Text Cipher
+cbceed92,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+yemmah xcspq mya ohgvym occb -> hatter found the bright book
+maedyah xcspq eocka lereda -> teacher found above palace
+bgpv nemdyau mya ngua xchaum -> king watches the wise forest
+Now, decrypt the following text: qhevcp qhaezu xchaum",dragon dreams forest,Text Cipher
+cbd76ba8,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.89s, distance = 194.11 m
+For t = 1.0s, distance = 8.12 m
+For t = 2.06s, distance = 34.45 m
+For t = 3.51s, distance = 100.01 m
+Now, determine the falling distance for t = 3.26s given d = 0.5*g*t^2.",86.27,Decimal Math
+cbe4288b,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+77+77 = 351
+57+54 = 911
+82+48 = 111
+34-59 = -25
+Now, determine the result for: 38+23",411,Integer Math
+cbece006,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00111111 -> 11110011
+11010111 -> 11010001
+01110000 -> 00111110
+10001110 -> 00100101
+11010101 -> 11111001
+00101100 -> 10001111
+11101011 -> 11100001
+10011110 -> 01100101
+11001010 -> 01110101
+10000001 -> 11101001
+
+Now, determine the output for: 11100111",00010001,Binary Logic
+cbf00fd5,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+42.04 m becomes 30.09
+22.06 m becomes 15.79
+11.27 m becomes 8.07
+37.6 m becomes 26.92
+Now, convert the following measurement: 9.19 m",6.58,Decimal Math
+cbf13263,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.31s, distance = 46.49 m
+For t = 1.65s, distance = 23.72 m
+For t = 4.15s, distance = 150.04 m
+For t = 2.59s, distance = 58.44 m
+Now, determine the falling distance for t = 3.25s given d = 0.5*g*t^2.",92.02,Decimal Math
+cbfb5002,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.12s, distance = 120.81 m
+For t = 2.72s, distance = 52.66 m
+For t = 3.13s, distance = 69.73 m
+Now, determine the falling distance for t = 4.69s given d = 0.5*g*t^2.",156.55,Decimal Math
+cc0fd7a8,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+34 -> XXXIV
+89 -> LXXXIX
+67 -> LXVII
+Now, write the number 65 in the Wonderland numeral system.",LXV,Roman Numerals
+cc23bdaa,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+62 -> LXII
+18 -> XVIII
+14 -> XIV
+27 -> XXVII
+57 -> LVII
+Now, write the number 6 in the Wonderland numeral system.",VI,Roman Numerals
+cc266e04,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+17 -> XVII
+25 -> XXV
+4 -> IV
+95 -> XCV
+Now, write the number 99 in the Wonderland numeral system.",XCIX,Roman Numerals
+cc3214e2,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+wtggdz mlsslkr de zlkfw -> rabbit follows in tower
+biffe dytndefr twlieu mlwfrz -> queen imagines around forest
+vwdehfrr kwdzfr zcf nlsufe yfrrtnf -> princess writes the golden message
+qden wftur zwftriwf -> king reads treasure
+qedncz udrhlpfwr hwxrzts -> knight discovers crystal
+Now, decrypt the following text: zcf yxrzfwdlir uwtnle rffr",the mysterious dragon sees,Text Cipher
+cc3ea471,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+)\-}{ = -'}
+\{-\\ = -}
+''+/< = }\'
+}}-}) = -'
+)'*!^ = \{'^
+Now, determine the result for: {)-<}",-!!,Symbol/Keyboard Shift
+cc4a4b69,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.16s, distance = 31.1 m
+For t = 2.15s, distance = 30.81 m
+For t = 3.86s, distance = 99.31 m
+Now, determine the falling distance for t = 4.82s given d = 0.5*g*t^2.",154.85,Decimal Math
+cc4ee1b4,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+66 -> LXVI
+78 -> LXXVIII
+81 -> LXXXI
+85 -> LXXXV
+65 -> LXV
+Now, write the number 11 in the Wonderland numeral system.",XI,Roman Numerals
+cc5011ac,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10101110 -> 01011101
+00111011 -> 01110111
+00001101 -> 00011011
+11011001 -> 10111011
+00011000 -> 00110011
+01010100 -> 10101010
+10001110 -> 00011101
+11001100 -> 10011001
+
+Now, determine the output for: 11101110",11011101,Binary Logic
+cc580e04,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+36.58 m becomes 49.70
+47.82 m becomes 64.98
+41.46 m becomes 56.33
+26.57 m becomes 36.10
+Now, convert the following measurement: 34.91 m",47.43,Decimal Math
+cc5d037a,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.29s, distance = 121.86 m
+For t = 2.06s, distance = 28.1 m
+For t = 3.88s, distance = 99.68 m
+Now, determine the falling distance for t = 4.51s given d = 0.5*g*t^2.",134.68,Decimal Math
+cc6a45f8,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+30.78 m becomes 38.88
+27.27 m becomes 34.45
+5.91 m becomes 7.47
+33.27 m becomes 42.03
+46.89 m becomes 59.23
+Now, convert the following measurement: 22.12 m",27.94,Decimal Math
+cc716361,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.3s, distance = 4.78 m
+For t = 2.8s, distance = 22.19 m
+For t = 2.35s, distance = 15.63 m
+Now, determine the falling distance for t = 2.95s given d = 0.5*g*t^2.",24.64,Decimal Math
+cc735e46,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+65(87 = (22
+71(58 = (13
+51`93 = 144
+Now, determine the result for: 44:82",4482,Integer Math
+cc7dd4ae,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01010101 -> 01010111
+10001110 -> 10100111
+10100001 -> 00101000
+01001010 -> 00000010
+01010100 -> 00010101
+00001100 -> 00000011
+11010110 -> 00010101
+00111101 -> 00000101
+10011000 -> 00000110
+11001100 -> 00100011
+
+Now, determine the output for: 01111110",00000011,Binary Logic
+cc800930,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+91`57 = 9157
+25`02 = 2502
+71/78 = 401
+53`29 = 5329
+54#65 = 11
+Now, determine the result for: 59/63",131,Integer Math
+cc812383,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+zuf oygyajdg ldffe iapck -> the colorful queen draws
+zuf qxkzfavydk ldffe fnhgyafk -> the mysterious queen explores
+kzdifez vqprvefk wfxyei svggprf -> student imagines beyond village
+wvai ivkoysfak hyzvye -> bird discovers potion
+Now, decrypt the following text: qydkf iafpqk zuf cvkf wyyb",mouse dreams the wise book,Text Cipher
+cc861605,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00101001 -> 00000001
+11010001 -> 00001010
+11010111 -> 00011010
+01001011 -> 00001000
+11111101 -> 00001111
+01100101 -> 00001000
+01011100 -> 00000010
+
+Now, determine the output for: 11101000",00000101,Binary Logic
+cc92d89f,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+^(-^( = >
+^[+`[ = ^[`[
+[[-(} = -|)
+?""*([ = ""^)|
+Now, determine the result for: ?|-""""",)[,Symbol/Keyboard Shift
+cca64860,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+?$#&{ = ((){
+$&#$^ = ""))&
+)(#{? = )))]
+!?#]? = ($^{
+Now, determine the result for: ""!+??",(,Symbol/Keyboard Shift
+cca882b8,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+>{`!{ = >{!#
+{|$|| = '<!
+[&${& = <'
+Now, determine the result for: !{`>)",>)<|,Symbol/Keyboard Shift
+cca9f6af,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.39s, distance = 26.96 m
+For t = 3.99s, distance = 75.13 m
+For t = 1.79s, distance = 15.12 m
+For t = 1.79s, distance = 15.12 m
+For t = 3.7s, distance = 64.61 m
+Now, determine the falling distance for t = 4.08s given d = 0.5*g*t^2.",78.56,Decimal Math
+ccb53663,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+34.42 m becomes 34.12
+30.47 m becomes 30.21
+44.14 m becomes 43.76
+Now, convert the following measurement: 27.48 m",27.24,Decimal Math
+ccbae35a,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+13.39 m becomes 22.06
+28.14 m becomes 46.36
+26.11 m becomes 43.01
+Now, convert the following measurement: 29.58 m",48.73,Decimal Math
+ccbbac0e,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.03s, distance = 38.15 m
+For t = 1.29s, distance = 15.41 m
+For t = 4.8s, distance = 213.31 m
+Now, determine the falling distance for t = 3.74s given d = 0.5*g*t^2.",129.5,Decimal Math
+ccc42ec2,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101101 -> 11010110
+11010100 -> 01011101
+01110010 -> 11101111
+01010100 -> 01011101
+11101111 -> 01001110
+00010010 -> 11101111
+10111100 -> 00011011
+11010010 -> 11101101
+00110110 -> 11001111
+
+Now, determine the output for: 10000010",01101011,Binary Logic
+cccb1db6,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+49.94 m becomes 84.02
+41.08 m becomes 69.11
+23.15 m becomes 38.95
+Now, convert the following measurement: 29.29 m",49.28,Decimal Math
+ccd2dbe4,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+ymnnwa klgexhwag gweawn -> hatter discovers secret
+falzewgg ltmjlzwg vzkwa emgnpw -> princess imagines under castle
+kamjxz kambg nyw gweawn kxxa -> dragon draws the secret door
+mplew kawmtg nyw jxpkwz twggmjw -> alice dreams the golden message
+Now, decrypt the following text: kamjxz balnwg vzkwa fmpmew",dragon writes under palace,Text Cipher
+ccd5baec,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+wjisde tzieyv byfuja uoyqj -> knight writes beyond ocean
+edy mfveyziugv mugvy tqeodyv -> the mysterious mouse watches
+qlioy vegaiyv edy vilcyz mizzuz -> alice studies the silver mirror
+Now, decrypt the following text: edy olycyz dqeeyz odqvyv",the clever hatter chases,Text Cipher
+ccddd1be,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.56s, distance = 93.69 m
+For t = 3.2s, distance = 46.14 m
+For t = 2.46s, distance = 27.27 m
+For t = 2.26s, distance = 23.01 m
+For t = 2.43s, distance = 26.6 m
+Now, determine the falling distance for t = 4.0s given d = 0.5*g*t^2.",72.09,Decimal Math
+cce4b469,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+96 -> XCVI
+71 -> LXXI
+24 -> XXIV
+91 -> XCI
+63 -> LXIII
+Now, write the number 1 in the Wonderland numeral system.",I,Roman Numerals
+ccede4a0,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11001111 -> 11001111
+10101100 -> 01110010
+00100011 -> 10111100
+10010110 -> 00111010
+01101010 -> 00001001
+01111100 -> 00110001
+11011111 -> 10001111
+
+Now, determine the output for: 10100010",10101010,Binary Logic
+cceeca1e,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+93 -> XCIII
+52 -> LII
+97 -> XCVII
+81 -> LXXXI
+Now, write the number 80 in the Wonderland numeral system.",LXXX,Roman Numerals
+ccf02dee,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00111000 -> 01001110
+11010110 -> 11100111
+11000100 -> 01010011
+01000101 -> 01011111
+10110101 -> 00111010
+00001001 -> 10100101
+01000100 -> 01010101
+10100001 -> 10110010
+
+Now, determine the output for: 11110101",10111001,Binary Logic
+ccf4b43c,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+^^+\# = ^^\#
+%@+$% = %@$%
+^?+?\ = ^??\
+""#-\% = -!!
+$@*@$ = $!&@
+Now, determine the result for: @""-!?",-%#,Symbol/Keyboard Shift
+ccfd3fe3,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00001101 -> 11010011
+01110101 -> 01011101
+11101001 -> 11111010
+11111011 -> 11111110
+01000000 -> 00010000
+01011101 -> 11010111
+01010011 -> 11110100
+
+Now, determine the output for: 01001011",11110010,Binary Logic
+ccff9e13,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+acskqoee hcpne jsccxc -> princess draws mirror
+pisqo lxvkh eoqcow -> alice found secret
+wuo hpcz hcprxk lxvkh -> the dark dragon found
+nsypch ncswoe vkhoc seipkh -> wizard writes under island
+Now, decrypt the following text: cpffsw lxiixne wuo eoqcow fxxz",rabbit follows the secret book,Text Cipher
+cd013121,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+86 -> LXXXVI
+5 -> V
+48 -> XLVIII
+Now, write the number 2 in the Wonderland numeral system.",II,Roman Numerals
+cd1280b0,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+42.56 m becomes 38.19
+20.34 m becomes 18.25
+23.88 m becomes 21.43
+Now, convert the following measurement: 15.53 m",13.93,Decimal Math
+cd149ff8,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+45*73 = 8991
+67-54 = -13
+96+76 = 731
+04-39 = -35
+Now, determine the result for: 53+39",921,Integer Math
+cd17f040,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11010011 -> 00100000
+01111010 -> 01000000
+10111000 -> 00000000
+10001011 -> 00000000
+11011000 -> 00000000
+11100000 -> 00000000
+00110110 -> 01000000
+10100100 -> 00000000
+00111111 -> 01100000
+01001111 -> 10000000
+
+Now, determine the output for: 00000101",00000000,Binary Logic
+cd1c5cc3,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+#]*|# = #]|#
+#!*]| = #!]|
+>|*|! = >||!
+Now, determine the result for: ``-]:",!`,Symbol/Keyboard Shift
+cd1ecf8d,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+fiuuog jzpen ufo swduogqzpd hzuqze -> hatter found the mysterious potion
+cpooe jzpen soddiko -> queen found message
+upguto miulfod ufo lztzgjpt ugoidpgo -> turtle watches the colorful treasure
+cpooe miulfod ufo ielqoeu kignoe -> queen watches the ancient garden
+Now, decrypt the following text: hgqelodd goind qedqno mzenogtien",princess reads inside wonderland,Text Cipher
+cd263ee9,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.15s, distance = 26.28 m
+For t = 2.21s, distance = 12.93 m
+For t = 1.02s, distance = 2.76 m
+For t = 3.79s, distance = 38.04 m
+For t = 1.54s, distance = 6.28 m
+Now, determine the falling distance for t = 4.43s given d = 0.5*g*t^2.",51.97,Decimal Math
+cd2e20b9,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+>%*{` = /]/
+%{+/` = `}
+%/+>} = ""``
+Now, determine the result for: >>+{`",||`,Symbol/Keyboard Shift
+cd3021c1,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+puzdwejj wyljej oye wruzvrj prmmse -> princess chases the curious puzzle
+oruose nvrdk wuqjols -> turtle found crystal
+oye jouldhe cdzhyo etpsvuej -> the strange knight explores
+azmluk nvrdk oye jouldhe gvvc -> wizard found the strange book
+oye wsefeu gzuk nvssvaj -> the clever bird follows
+Now, decrypt the following text: oye jouldhe jorkedo jeej",the strange student sees,Text Cipher
+cd37d0d3,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01011101 -> 01010101
+11111101 -> 01011111
+10011001 -> 01111011
+10000101 -> 10011011
+00000110 -> 01001111
+10000000 -> 11111011
+00110111 -> 10000111
+10100110 -> 01001010
+
+Now, determine the output for: 11011100",00011101,Binary Logic
+cd42f555,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.56s, distance = 83.46 m
+For t = 2.93s, distance = 56.54 m
+For t = 2.8s, distance = 51.63 m
+For t = 2.15s, distance = 30.44 m
+Now, determine the falling distance for t = 1.56s given d = 0.5*g*t^2.",16.03,Decimal Math
+cd4d7537,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+kovva xtvzuvh xtyhuzl -> queen creates crystal
+uvzxfvt tvzqh oaqvt jsllzcv -> teacher reads under village
+qtzcga hvvh ufv fsqqva hvxtvu -> dragon sees the hidden secret
+Now, decrypt the following text: ufv rshv nsac sbzcsavh",the wise king imagines,Text Cipher
+cd4fb97c,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+gqooz ewqzl jmwco cjaaox -> queen found above valley
+jabio toot jmwco abmnjnx -> alice sees above library
+yko jzibozy gqooz fnbyot -> the ancient queen writes
+yqnyao inojyot bztblo abmnjnx -> turtle creates inside library
+Now, decrypt the following text: tyqlozy lbtiwcont yko rxtyonbwqt ijtyao",student discovers the mysterious castle,Text Cipher
+cd581510,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+24 -> XXIV
+60 -> LX
+5 -> V
+76 -> LXXVI
+Now, write the number 13 in the Wonderland numeral system.",XIII,Roman Numerals
+cd5e23c7,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+%#}%' = !!
+{<`]{ = &
+!)`#] = '#
+#&|^# = {{#&
+Now, determine the result for: <%}{#",]{&,Symbol/Keyboard Shift
+cd6cdb84,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+amhfuv amhol esj lgkyjm thn -> dragon draws the silver map
+tublj wubva esj lgkyjm leumc -> mouse found the silver story
+ejhpsjm amhol esj ahmz tgmmum -> teacher draws the dark mirror
+Now, decrypt the following text: zvgfse aglpuyjml esj ljpmje thn",knight discovers the secret map,Text Cipher
+cd7b5aed,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+10.04 m becomes 17.46
+28.22 m becomes 49.08
+24.86 m becomes 43.23
+44.91 m becomes 78.10
+44.29 m becomes 77.02
+Now, convert the following measurement: 14.74 m",25.63,Decimal Math
+cd84db78,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+16.81 m becomes 21.85
+44.65 m becomes 58.04
+26.41 m becomes 34.33
+33.52 m becomes 43.58
+14.1 m becomes 18.33
+Now, convert the following measurement: 22.63 m",29.42,Decimal Math
+cd85cfae,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+38 -> XXXVIII
+29 -> XXIX
+49 -> XLIX
+81 -> LXXXI
+Now, write the number 68 in the Wonderland numeral system.",LXVIII,Roman Numerals
+cd8b5299,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.78s, distance = 26.17 m
+For t = 4.94s, distance = 201.54 m
+For t = 2.69s, distance = 59.76 m
+For t = 4.61s, distance = 175.51 m
+For t = 1.44s, distance = 17.12 m
+Now, determine the falling distance for t = 1.87s given d = 0.5*g*t^2.",28.88,Decimal Math
+cd8d9d82,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.89s, distance = 12.7 m
+For t = 1.06s, distance = 3.99 m
+For t = 4.68s, distance = 77.84 m
+For t = 3.38s, distance = 40.6 m
+For t = 3.2s, distance = 36.39 m
+Now, determine the falling distance for t = 3.91s given d = 0.5*g*t^2.",54.34,Decimal Math
+cd93713c,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11110111 -> 00000000
+00010101 -> 00000000
+10000000 -> 00000000
+10100111 -> 00000000
+00111001 -> 00000000
+11001000 -> 00000001
+01101111 -> 00000000
+10011010 -> 00000001
+
+Now, determine the output for: 01010111",00000000,Binary Logic
+cd944c7a,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+88 -> LXXXVIII
+100 -> C
+63 -> LXIII
+45 -> XLV
+Now, write the number 79 in the Wonderland numeral system.",LXXIX,Roman Numerals
+cd94ec17,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+22)64 = 86
+27%16 = 11%
+85%17 = 31
+Now, determine the result for: 75)79",451,Integer Math
+cd9c0930,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.22s, distance = 60.58 m
+For t = 2.86s, distance = 47.79 m
+For t = 3.06s, distance = 54.71 m
+For t = 3.35s, distance = 65.57 m
+For t = 1.73s, distance = 17.49 m
+Now, determine the falling distance for t = 3.08s given d = 0.5*g*t^2.",55.43,Decimal Math
+cd9d50e2,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+61-79 = -18
+92+76 = 7692
+53-24 = -7
+Now, determine the result for: 93+52",5293,Integer Math
+cda3796e,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+37.73 m becomes 69.99
+23.28 m becomes 43.18
+37.47 m becomes 69.51
+Now, convert the following measurement: 25.11 m",46.58,Decimal Math
+cda551e4,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+55 -> LV
+43 -> XLIII
+39 -> XXXIX
+Now, write the number 27 in the Wonderland numeral system.",XXVII,Roman Numerals
+cda9b5c3,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+zwmtxy fnppnob yxe bedjey hsuupe -> knight follows the secret puzzle
+yxe vljz yeldxej fnswv -> the dark teacher found
+gmjv bysvmeb hsuupe -> bird studies puzzle
+Now, decrypt the following text: vjltnw beeb mwbmve onwvejplwv",dragon sees inside wonderland,Text Cipher
+cdbeab98,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+20.38 m becomes 14.91
+15.47 m becomes 11.32
+27.23 m becomes 19.92
+20.08 m becomes 14.69
+10.7 m becomes 7.83
+Now, convert the following measurement: 18.93 m",13.85,Decimal Math
+cdc86263,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+63 -> LXIII
+87 -> LXXXVII
+24 -> XXIV
+Now, write the number 38 in the Wonderland numeral system.",XXXVIII,Roman Numerals
+cde140d3,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+38.99 m becomes 32.59
+7.01 m becomes 5.86
+11.97 m becomes 10.00
+32.86 m becomes 27.46
+43.78 m becomes 36.59
+Now, convert the following measurement: 29.86 m",24.96,Decimal Math
+cde6cc3c,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.59s, distance = 23.88 m
+For t = 1.01s, distance = 9.64 m
+For t = 2.28s, distance = 49.11 m
+For t = 1.0s, distance = 9.45 m
+For t = 3.59s, distance = 121.76 m
+Now, determine the falling distance for t = 1.94s given d = 0.5*g*t^2.",35.56,Decimal Math
+cde9f7ba,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+17:75 = 821
+26?72 = 7226
+04[71 = 32
+Now, determine the result for: 15[33",81,Integer Math
+cdec898a,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+)>-}] = -<%
+%`-/` = /
+`>+%/ = )?
+<}+)] = }?/
+Now, determine the result for: >}+]?",<?/,Symbol/Keyboard Shift
+cdfa4933,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+56 -> LVI
+51 -> LI
+10 -> X
+35 -> XXXV
+1 -> I
+Now, write the number 14 in the Wonderland numeral system.",XIV,Roman Numerals
+ce00ffe4,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00011000 -> 00100000
+01111101 -> 11111110
+10010011 -> 00000110
+10011100 -> 00110001
+01001011 -> 00001100
+11000110 -> 00011000
+00101010 -> 00000100
+
+Now, determine the output for: 11111000",11110001,Binary Logic
+ce017bb0,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+aeo wqmusqp wda wedpop -> the curious cat chases
+hmdisc hmdnp uc jsqcaduc -> dragon draws in mountain
+aodweom tsxxsnp aemsqie swodc -> teacher follows through ocean
+aeo pamdcio vumh wmodaop -> the strange bird creates
+aeo powmoa kmucwopp hmodjp -> the secret princess dreams
+Now, decrypt the following text: aeo dcwuoca rcuiea ozkxsmop",the ancient knight explores,Text Cipher
+ce03529d,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+ovt jtehto shgzetjj htrfj -> the secret princess reads
+rbget ehtrotj erjobt -> alice creates castle
+hrmmgo ehtrotj ovt lkbftz erjobt -> rabbit creates the golden castle
+mghf txsbkhtj ovt wajothgknj ehajorb -> bird explores the mysterious crystal
+unttz qroevtj ovt qgjt ehajorb -> queen watches the wise crystal
+Now, decrypt the following text: ero txsbkhtj jokha",cat explores story,Text Cipher
+ce064ad8,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+opyvji kciujgx vcbegp -> knight watches garden
+qhzxg ubgcigx ijg kyxg ogf -> mouse creates the wise key
+opyvji kciujgx ijg urgtgb qgxxcvg -> knight watches the clever message
+ijg xyrtgb qhzxg bgcex -> the silver mouse reads
+Now, decrypt the following text: ebcvhp yqcvypgx ibgcxzbg",dragon imagines treasure,Text Cipher
+ce094207,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10110001 -> 00011011
+10011100 -> 11001001
+01111001 -> 00010111
+11010101 -> 01011101
+10100010 -> 00101010
+11111110 -> 11101111
+10000010 -> 00101000
+
+Now, determine the output for: 10110010",00101011,Binary Logic
+ce140627,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+28 -> XXVIII
+75 -> LXXV
+31 -> XXXI
+Now, write the number 17 in the Wonderland numeral system.",XVII,Roman Numerals
+ce195c74,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+29.25 m becomes 49.25
+12.21 m becomes 20.56
+21.83 m becomes 36.76
+18.58 m becomes 31.29
+Now, convert the following measurement: 19.02 m",32.03,Decimal Math
+ce1e1f23,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.15s, distance = 77.84 m
+For t = 4.34s, distance = 85.13 m
+For t = 4.68s, distance = 99.0 m
+For t = 3.44s, distance = 53.49 m
+Now, determine the falling distance for t = 4.17s given d = 0.5*g*t^2.",78.6,Decimal Math
+ce2df062,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.12s, distance = 156.08 m
+For t = 2.96s, distance = 80.56 m
+For t = 1.07s, distance = 10.53 m
+For t = 2.42s, distance = 53.85 m
+For t = 4.62s, distance = 196.26 m
+Now, determine the falling distance for t = 2.36s given d = 0.5*g*t^2.",51.21,Decimal Math
+ce2e0e08,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.74s, distance = 194.61 m
+For t = 4.72s, distance = 192.97 m
+For t = 2.52s, distance = 55.0 m
+For t = 3.01s, distance = 78.48 m
+Now, determine the falling distance for t = 2.9s given d = 0.5*g*t^2.",72.84,Decimal Math
+ce2f47a9,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+bjwle crotl ajrels -> mouse draws forest
+seoiper ajxxjtl fhlfce jieoh -> teacher follows inside ocean
+ios cflijgerl spe ohifehs qjjy -> cat discovers the ancient book
+Now, decrypt the following text: vrfhiell ireosel bellone",princess creates message,Text Cipher
+ce32bb72,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.56s, distance = 14.79 m
+For t = 1.05s, distance = 6.7 m
+For t = 3.79s, distance = 87.29 m
+For t = 3.92s, distance = 93.38 m
+For t = 1.81s, distance = 19.91 m
+Now, determine the falling distance for t = 1.45s given d = 0.5*g*t^2.",12.78,Decimal Math
+ce338e63,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.02s, distance = 12.06 m
+For t = 2.89s, distance = 24.69 m
+For t = 2.04s, distance = 12.3 m
+For t = 3.65s, distance = 39.39 m
+Now, determine the falling distance for t = 3.47s given d = 0.5*g*t^2.",35.6,Decimal Math
+ce3b9926,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.61s, distance = 22.02 m
+For t = 3.11s, distance = 82.18 m
+For t = 1.4s, distance = 16.65 m
+Now, determine the falling distance for t = 2.45s given d = 0.5*g*t^2.",51.0,Decimal Math
+ce42ad50,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.72s, distance = 13.54 m
+For t = 2.86s, distance = 37.44 m
+For t = 1.37s, distance = 8.59 m
+Now, determine the falling distance for t = 4.2s given d = 0.5*g*t^2.",80.73,Decimal Math
+ce507d39,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+41?52 = 93
+54%27 = 0423
+66?95 = 521
+24""11 = 13
+73%71 = 926
+Now, determine the result for: 85%92",2861,Integer Math
+ce5367dc,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+blwwpt vtrkpsv ariius -> rabbit studies puzzle
+tgs eusjsb glttsb ofuufmv -> the clever hatter follows
+lupes pdlxpqsv pq mfqksbulqk -> alice imagines in wonderland
+mpilbk bslkv tgs lqepsqt elvtus -> wizard reads the ancient castle
+Now, decrypt the following text: tgs eusjsb nqpxgt eglvsv",the clever knight chases,Text Cipher
+ce5650d9,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+aemdseb tanhvet ase ybvqsa omj -> teacher studies the bright map
+smaaeb hbmgt qmbhek -> hatter draws garden
+mivde hbemot jnuuie -> alice dreams puzzle
+dma gbvaet oettmqe -> cat writes message
+Now, decrypt the following text: dma wriirgt ase drirbwni abemtnbe",cat follows the colorful treasure,Text Cipher
+ce57e3d0,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+28.36 m becomes 56.49
+42.03 m becomes 83.73
+24.12 m becomes 48.05
+Now, convert the following measurement: 5.87 m",11.69,Decimal Math
+ce595dcd,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+oheznt sxezstqw mbq wsjfqh xea -> dragon imagines the silver map
+xncwq hqeow onnh -> mouse reads door
+mbq wqlhqm gsho qpajnhqw -> the secret bird explores
+Now, decrypt the following text: isueho qpajnhqw mbhnczb xnctmest",wizard explores through mountain,Text Cipher
+ce5e0fc1,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+7.97 m becomes 5.07
+11.05 m becomes 7.02
+22.1 m becomes 14.05
+16.56 m becomes 10.53
+40.2 m becomes 25.55
+Now, convert the following measurement: 20.63 m",13.11,Decimal Math
+ce6f3ab9,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+48.0 m becomes 78.79
+17.85 m becomes 29.30
+11.43 m becomes 18.76
+Now, convert the following measurement: 43.74 m",71.80,Decimal Math
+ce7138bf,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+34|42 = 75
+65[10 = 650
+78[97 = 7566
+95%35 = 25
+65[18 = 1170
+Now, determine the result for: 75%24",3,Integer Math
+ce75523c,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+36.93 m becomes 44.71
+19.01 m becomes 23.01
+26.18 m becomes 31.70
+21.64 m becomes 26.20
+Now, convert the following measurement: 24.11 m",29.19,Decimal Math
+ce7ab108,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+5 -> V
+50 -> L
+35 -> XXXV
+18 -> XVIII
+Now, write the number 45 in the Wonderland numeral system.",XLV,Roman Numerals
+ce8212b8,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+5.13 m becomes 5.40
+16.36 m becomes 17.21
+24.69 m becomes 25.97
+Now, convert the following measurement: 18.68 m",19.65,Decimal Math
+ce862776,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01111000 -> 11011100
+10111100 -> 10101110
+10101000 -> 11110100
+10111000 -> 10111100
+00000011 -> 00001101
+11011111 -> 00010011
+01000110 -> 00111011
+11100111 -> 11101111
+10011011 -> 00100001
+11011100 -> 00011110
+
+Now, determine the output for: 10000000",01000000,Binary Logic
+ce90a920,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.6s, distance = 64.53 m
+For t = 2.64s, distance = 34.7 m
+For t = 3.72s, distance = 68.9 m
+For t = 3.86s, distance = 74.19 m
+For t = 3.63s, distance = 65.61 m
+Now, determine the falling distance for t = 1.54s given d = 0.5*g*t^2.",11.81,Decimal Math
+ce9e73a0,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+34.92 m becomes 61.81
+14.62 m becomes 25.88
+32.48 m becomes 57.49
+Now, convert the following measurement: 40.86 m",72.32,Decimal Math
+cea926f8,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+mqemfn cbkjcpny man gqecoqy xoov -> turtle imagines the curious book
+akmmne hoqps vnl -> hatter found key
+vcpj hoffozy womcop -> king follows potion
+man blymnecoqy zcikes sekzy -> the mysterious wizard draws
+vpcjam zkmgany man gofoehqf hoenym -> knight watches the colorful forest
+Now, decrypt the following text: mqemfn ynny cp jkesnp",turtle sees in garden,Text Cipher
+cead963f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+85 -> LXXXV
+34 -> XXXIV
+88 -> LXXXVIII
+27 -> XXVII
+Now, write the number 34 in the Wonderland numeral system.",XXXIV,Roman Numerals
+ceb69396,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.71s, distance = 62.93 m
+For t = 2.78s, distance = 66.22 m
+For t = 1.5s, distance = 19.28 m
+For t = 2.82s, distance = 68.14 m
+For t = 4.67s, distance = 186.88 m
+Now, determine the falling distance for t = 4.77s given d = 0.5*g*t^2.",194.97,Decimal Math
+cebaa9b5,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01010011 -> 10011000
+01001001 -> 01001000
+01101011 -> 01011000
+01001000 -> 01000000
+01011110 -> 11110000
+10100100 -> 00100000
+11101110 -> 01110000
+10110011 -> 10011000
+10000111 -> 00111000
+10110100 -> 10100000
+
+Now, determine the output for: 00110011",10011000,Binary Logic
+ced947c8,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00000111 -> 00001000
+00011101 -> 00101000
+11001100 -> 00100110
+01110011 -> 10001011
+11000011 -> 00001110
+01110010 -> 10010011
+10001111 -> 00001100
+10111001 -> 01001101
+10001000 -> 01000100
+00111111 -> 00001001
+
+Now, determine the output for: 01101011",01001011,Binary Logic
+cee07c09,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+98*06 = 0698
+09<69 = 6
+93$64 = 4971
+26*93 = 9326
+Now, determine the result for: 84$83",4281,Integer Math
+cee73e91,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+qft jochv tmaocpm xdzzfpw -> cat found through village
+tmw iretwadoce mfttwa wkszoawe -> the mysterious hatter explores
+tmw etafhpw iocew vawfie -> the strange mouse dreams
+ydlfav qawftwe tmw vfan joawet -> wizard creates the dark forest
+Now, decrypt the following text: ydlfav wkszoawe qfetzw",wizard explores castle,Text Cipher
+ceeaa3ca,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+gjyyqd aybomqa jdubro xubryjmr -> hatter studies around mountain
+hrmfgy qpvcudqa mr fjdoqr -> knight explores in garden
+gjyyqd qpvcudqa mr cmldjdn -> hatter explores in library
+Now, decrypt the following text: ygq xnayqdmuba kbqqr odqjxa",the mysterious queen dreams,Text Cipher
+cef15a1b,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+hgw ypxpteox jtqdywll uqlypvwtl -> the colorful princess discovers
+hgw falhwtqpol hothxw utzbl -> the mysterious turtle draws
+gzhhwt lhouqwl hgw yxwvwt eptwlh -> hatter studies the clever forest
+zxqyw btqhwl oduwt eptwlh -> alice writes under forest
+hwzygwt ytwzhwl oduwt jzxzyw -> teacher creates under palace
+Now, decrypt the following text: gzhhwt btqhwl cwapdu yzlhxw",hatter writes beyond castle,Text Cipher
+cef4c8a9,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+`]*{[ = [[{
+`[*"""" = )\`]
+]`+[{ = )>]
+((*]# = (""{>
+Now, determine the result for: [{-##",]`,Symbol/Keyboard Shift
+cef50c24,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+/<}<! = /#&/
+?/}`` = ?</
+<{$#< = `)
+/)}""< = )""{#
+{`$?! = )?
+Now, determine the result for: `<$`/",?,Symbol/Keyboard Shift
+cf06a7ce,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+96 -> XCVI
+94 -> XCIV
+31 -> XXXI
+19 -> XIX
+Now, write the number 80 in the Wonderland numeral system.",LXXX,Roman Numerals
+cf0f56d2,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+38.92 m becomes 64.47
+49.42 m becomes 81.87
+48.97 m becomes 81.12
+48.6 m becomes 80.51
+Now, convert the following measurement: 25.93 m",42.96,Decimal Math
+cf1cca51,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11101111 -> 00011011
+01111010 -> 00010100
+01011110 -> 00010100
+10111110 -> 00101101
+11101010 -> 00010000
+01110001 -> 00000000
+00000010 -> 00000000
+11100011 -> 00000000
+11101100 -> 00011001
+11011001 -> 00110010
+
+Now, determine the output for: 11000101",00000001,Binary Logic
+cf250a13,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+qhxcn jvnibnc iphln qhxobimo -> mouse creates above mountain
+axnno khwwhdc bvnicxvn -> queen follows treasure
+brn cmwlnv qhxcn svniqc -> the silver mouse dreams
+bxvbwn mqitmonc mocmsn cjrhhw -> turtle imagines inside school
+Now, decrypt the following text: brn qitmjiw gomtrb vnisc",the magical knight reads,Text Cipher
+cf26d29e,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+83 -> LXXXIII
+95 -> XCV
+100 -> C
+42 -> XLII
+Now, write the number 75 in the Wonderland numeral system.",LXXV,Roman Numerals
+cf29b8dc,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+8.2 m becomes 7.28
+42.35 m becomes 37.60
+35.0 m becomes 31.07
+9.97 m becomes 8.85
+Now, convert the following measurement: 23.9 m",21.22,Decimal Math
+cf2a4028,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+""}+&} = :"":
+/}+[& = ::!
+!!*}& = [>[(
+Now, determine the result for: ([*&:","!""{{",Symbol/Keyboard Shift
+cf356d18,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+55>52 = 3
+73>14 = 59
+38?78 = 115
+10-76 = 760
+59-45 = 2655
+Now, determine the result for: 78>72",6,Integer Math
+cf3629fc,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101000 -> 01100011
+00001110 -> 01000000
+00110110 -> 00111001
+00111110 -> 00011001
+00111000 -> 00000001
+10101010 -> 01010101
+11100110 -> 00110111
+
+Now, determine the output for: 10010111",11101000,Binary Logic
+cf447906,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00111001 -> 01001000
+11111111 -> 11110011
+00001001 -> 01001110
+10001110 -> 11001110
+11010101 -> 00010111
+00011101 -> 10001100
+10010000 -> 11101111
+01110001 -> 11000001
+11110100 -> 00100011
+10110100 -> 00101011
+
+Now, determine the output for: 11000010",10000111,Binary Logic
+cf463245,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+76 -> LXXVI
+54 -> LIV
+37 -> XXXVII
+80 -> LXXX
+39 -> XXXIX
+Now, write the number 56 in the Wonderland numeral system.",LVI,Roman Numerals
+cf49ae7a,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+29 -> XXIX
+75 -> LXXV
+96 -> XCVI
+14 -> XIV
+Now, write the number 97 in the Wonderland numeral system.",XCVII,Roman Numerals
+cf4c04c0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+${*#{ = '@@{
+'{*[[ = $:/[
+{$-[# = |(
+|:-[: = (
+([*:[ = /(:
+Now, determine the result for: @|-#|",-[,Symbol/Keyboard Shift
+cf4c2ead,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+egorz hpvrzr vwgosk urnvsk -> mouse chases around island
+dowdnz hpvrzr dpz hnzqzw hvrdnz -> turtle chases the clever castle
+dpz murz rdokzsd mvdhpzr -> the wise student watches
+egorz zclngwzr dpz ignkzs euwwgw -> mouse explores the golden mirror
+Now, decrypt the following text: mubvwk kwzver dwzvrowz",wizard dreams treasure,Text Cipher
+cf4de024,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+5 -> V
+63 -> LXIII
+73 -> LXXIII
+81 -> LXXXI
+Now, write the number 61 in the Wonderland numeral system.",LXI,Roman Numerals
+cf4df746,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+22.8 m becomes 21.05
+14.64 m becomes 13.51
+21.4 m becomes 19.75
+33.09 m becomes 30.55
+25.05 m becomes 23.12
+Now, convert the following measurement: 38.16 m",35.23,Decimal Math
+cf517124,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+44^31 = 75
+95""96 = 01
+45^88 = 241
+Now, determine the result for: 03^21",24,Integer Math
+cf54a8d8,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+66 -> LXVI
+45 -> XLV
+95 -> XCV
+88 -> LXXXVIII
+95 -> XCV
+Now, write the number 15 in the Wonderland numeral system.",XV,Roman Numerals
+cf5b4ab4,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00101100 -> 00010110
+01111111 -> 00111111
+11000011 -> 11100001
+00011101 -> 00001110
+01000001 -> 10100000
+00110100 -> 00011010
+11011000 -> 01101100
+00111010 -> 00011101
+
+Now, determine the output for: 11011001",11101100,Binary Logic
+cf684dbe,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.99s, distance = 152.84 m
+For t = 3.24s, distance = 64.43 m
+For t = 1.62s, distance = 16.11 m
+For t = 4.38s, distance = 117.75 m
+Now, determine the falling distance for t = 3.35s given d = 0.5*g*t^2.",68.88,Decimal Math
+cf6dcfce,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+52 -> LII
+83 -> LXXXIII
+45 -> XLV
+19 -> XIX
+18 -> XVIII
+Now, write the number 51 in the Wonderland numeral system.",LI,Roman Numerals
+cf79c10e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+)}-]> = &?
+()-<) = &{
+]}\)> = (<<&
+??[}< = #)
+Now, determine the result for: >]-#>",?(,Symbol/Keyboard Shift
+cf7a503e,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.74s, distance = 67.81 m
+For t = 1.08s, distance = 5.65 m
+For t = 4.83s, distance = 113.1 m
+Now, determine the falling distance for t = 2.41s given d = 0.5*g*t^2.",28.16,Decimal Math
+cf821623,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+wfs wjfvzv bh yfgtzh -> cat chases in garden
+jfsszg vsptbzv fndlz mbngfgx -> hatter studies above library
+wfs wjfvzv sjgdpyj kdhtzgmfht -> cat chases through wonderland
+sjz fhwbzhs ahbyjs ziemdgzv -> the ancient knight explores
+Now, decrypt the following text: spgsmz kgbszv tddg",turtle writes door,Text Cipher
+cf8405a9,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+27.33 m becomes 20.73
+27.01 m becomes 20.48
+35.1 m becomes 26.62
+Now, convert the following measurement: 25.18 m",19.10,Decimal Math
+cf84c023,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+78]94 = 7331
+23*98 = *75
+93]42 = 3905
+Now, determine the result for: 45*32",13,Integer Math
+cf8c8ff7,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+34.44 m becomes 59.61
+44.74 m becomes 77.44
+38.21 m becomes 66.14
+43.01 m becomes 74.44
+Now, convert the following measurement: 46.75 m",80.92,Decimal Math
+cf8f0b16,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+71 -> LXXI
+35 -> XXXV
+1 -> I
+Now, write the number 12 in the Wonderland numeral system.",XII,Roman Numerals
+cf9195dc,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+zery jmpxclb eq bxctta -> bird watches in school
+seqk xcmblb zlutqy ebamqy -> king chases beyond island
+pcl ymrs porpal bpoyelb -> the dark turtle studies
+pcl blxrlp nollq xrlmplb -> the secret queen creates
+Now, decrypt the following text: pcl ymrs rmzzep yrmjb",the dark rabbit draws,Text Cipher
+cf97b73f,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+tpfua hladmau fgnal ydooak -> mouse creates under valley
+nldipg nldbu mca iponag mladufla -> dragon draws the golden treasure
+vgxicm hcduau mca ndlv zpmxpg -> knight chases the dark potion
+mca iponag bxedln umfnxau -> the golden wizard studies
+mca hoayal mflmoa aqzoplau -> the clever turtle explores
+Now, decrypt the following text: zlxghauu bdmhcau mca umldgia vak",princess watches the strange key,Text Cipher
+cf9bebe9,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11010011 -> 01011011
+00001101 -> 01001101
+11110011 -> 11001011
+01011001 -> 00110111
+10001100 -> 10001001
+00011001 -> 00010111
+11101001 -> 10101111
+11101111 -> 10110101
+
+Now, determine the output for: 10100101",10111001,Binary Logic
+cfa59b38,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+18#56 = 1007
+89-22 = 111
+81+97 = 16
+63#91 = 5732
+76-58 = 134
+Now, determine the result for: 13#18",233,Integer Math
+cfb1b2c1,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01100001 -> 00100001
+01010000 -> 00000001
+10100011 -> 01100010
+01000001 -> 00100001
+10000000 -> 00000010
+01111110 -> 11000001
+10101001 -> 00100010
+
+Now, determine the output for: 01001101",10100001,Binary Logic
+cfbef74c,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+fez kszbzg qodref kgzjfzt -> the clever knight creates
+qodref tzzt fez ednnzo rjgnzo -> knight sees the hidden garden
+cgdokztt zmcsvgzt aonzg ivaofjdo -> princess explores under mountain
+gjxxdf tzzt fez rvsnzo xvvq -> rabbit sees the golden book
+Now, decrypt the following text: qodref ngjht kjtfsz",knight draws castle,Text Cipher
+cfc594f6,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+13.05 m becomes 20.08
+18.69 m becomes 28.75
+12.49 m becomes 19.21
+12.21 m becomes 18.78
+Now, convert the following measurement: 36.5 m",56.15,Decimal Math
+cfc7103b,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+38.87 m becomes 72.89
+36.71 m becomes 68.84
+11.94 m becomes 22.39
+Now, convert the following measurement: 15.53 m",29.12,Decimal Math
+cfd312b1,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+&'-[$ = -:{
+:?*/: = {\&[
+'$*&' = &:[:
+$(-?[ = -&{
+Now, determine the result for: ?(*{?",{[\?,Symbol/Keyboard Shift
+cfe3c50f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+12 -> XII
+19 -> XIX
+86 -> LXXXVI
+Now, write the number 68 in the Wonderland numeral system.",LXVIII,Roman Numerals
+cfe840b0,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.36s, distance = 11.22 m
+For t = 3.04s, distance = 56.07 m
+For t = 4.91s, distance = 146.28 m
+For t = 4.31s, distance = 112.71 m
+For t = 3.74s, distance = 84.87 m
+Now, determine the falling distance for t = 3.64s given d = 0.5*g*t^2.",80.39,Decimal Math
+cfe89737,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+99 -> XCIX
+61 -> LXI
+86 -> LXXXVI
+51 -> LI
+Now, write the number 91 in the Wonderland numeral system.",XCI,Roman Numerals
+cfea27e3,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.2s, distance = 72.33 m
+For t = 1.03s, distance = 4.35 m
+For t = 4.2s, distance = 72.33 m
+For t = 4.71s, distance = 90.96 m
+For t = 1.06s, distance = 4.61 m
+Now, determine the falling distance for t = 1.54s given d = 0.5*g*t^2.",9.72,Decimal Math
+cfebb054,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.27s, distance = 118.18 m
+For t = 2.33s, distance = 35.19 m
+For t = 1.01s, distance = 6.61 m
+For t = 3.47s, distance = 78.04 m
+For t = 4.87s, distance = 153.72 m
+Now, determine the falling distance for t = 3.82s given d = 0.5*g*t^2.",94.58,Decimal Math
+cfebd5f8,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.98s, distance = 23.58 m
+For t = 1.56s, distance = 14.64 m
+For t = 2.74s, distance = 45.16 m
+Now, determine the falling distance for t = 4.72s given d = 0.5*g*t^2.",134.0,Decimal Math
+cff450fd,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+15.94 m becomes 28.25
+47.63 m becomes 84.40
+30.75 m becomes 54.49
+32.21 m becomes 57.08
+Now, convert the following measurement: 21.68 m",38.42,Decimal Math
+cff75782,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+mqb sdadcura voiecp udaadvx -> the colorful wizard follows
+mrcmab vcombx eldnb dsbeh -> turtle writes above ocean
+mbesqbc vcombx mqb srcodrx sexmab -> teacher writes the curious castle
+pcezdh pcbeyx udcbxm -> dragon dreams forest
+wcohsbxx scbembx mqb ehsobhm xbscbm -> princess creates the ancient secret
+Now, decrypt the following text: voiecp pcevx wdmodh",wizard draws potion,Text Cipher
+d006c326,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+jtm uqbgmqj ogeuwx bwmujml -> the ancient wizard creates
+wurrgj ljdxgml jtm bkykwvdy zmlluam -> rabbit studies the colorful message
+rgwx gzuagqml pmc -> bird imagines key
+jmubtmw ljdxgml lmbwmj -> teacher studies secret
+Now, decrypt the following text: uygbm msnykwml rmckqx buhm",alice explores beyond cave,Text Cipher
+d008b0b6,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+79+05 = 741
+23+28 = 411
+14*82 = 7411
+Now, determine the result for: 37+85",131,Integer Math
+d00b9ac8,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+56 -> LVI
+40 -> XL
+15 -> XV
+79 -> LXXIX
+52 -> LII
+Now, write the number 100 in the Wonderland numeral system.",C,Roman Numerals
+d016485f,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+poxsw swws nzw prtlurc pra -> mouse sees the magical map
+nzw slckwe nxencw dlsuokwes -> the silver turtle discovers
+ervvln yoxmd nzw slckwe aonlom -> rabbit found the silver potion
+nzw phsnweloxs rcluw snxdlws -> the mysterious alice studies
+Now, decrypt the following text: dertom swws rvokw arcruw",dragon sees above palace,Text Cipher
+d01aeeda,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10010101 -> 11100110
+11000010 -> 01010111
+10101101 -> 01100101
+00101111 -> 11001101
+11100100 -> 10110111
+01111110 -> 10011011
+01010111 -> 01001010
+11001001 -> 00100111
+01111000 -> 01111011
+00000111 -> 01001111
+
+Now, determine the output for: 00001101",01101111,Binary Logic
+d01b69aa,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+gxugha zuacpm gva pcyedch guacmxua -> turtle dreams the magical treasure
+prxma duacgam curxoz grbau -> mouse creates around tower
+gacdvau uaczm oacu mdvrrh -> teacher reads near school
+Now, decrypt the following text: jxaao mgxzeam irgero",queen studies potion,Text Cipher
+d030b265,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10100011 -> 00110001
+11101100 -> 11000001
+01000000 -> 00000000
+00111100 -> 11000000
+00111110 -> 11100000
+11000110 -> 01100001
+01000101 -> 01010000
+10101101 -> 11010001
+
+Now, determine the output for: 00001100",11000000,Binary Logic
+d03223ca,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11100011 -> 00011110
+11100111 -> 00011110
+00001000 -> 00000000
+01111001 -> 11001011
+10000111 -> 00011100
+10111001 -> 01010111
+11010011 -> 10011110
+
+Now, determine the output for: 10100111",00011100,Binary Logic
+d033513f,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+35+34 = 59
+32*46 = 2741
+75*62 = 2841
+07+94 = 811
+57*66 = 0594
+Now, determine the result for: 91+12",93,Integer Math
+d035c02e,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+10.03 m becomes 8.14
+9.81 m becomes 7.96
+47.9 m becomes 38.88
+10.71 m becomes 8.69
+Now, convert the following measurement: 16.85 m",13.68,Decimal Math
+d04a6603,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+28 -> XXVIII
+25 -> XXV
+18 -> XVIII
+5 -> V
+Now, write the number 34 in the Wonderland numeral system.",XXXIV,Roman Numerals
+d062642e,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01011000 -> 00001011
+10110100 -> 10010110
+01101101 -> 10101101
+10010011 -> 01110010
+10111010 -> 01010111
+11001100 -> 10011001
+11010110 -> 11011010
+11010011 -> 01111010
+01101110 -> 11001101
+11110110 -> 11011110
+
+Now, determine the output for: 10010000",00010010,Binary Logic
+d065968c,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00100000 -> 10101111
+11100011 -> 11111000
+11100010 -> 01111010
+11111011 -> 11001010
+01101110 -> 00001111
+10010010 -> 10110110
+01110100 -> 00110101
+11010100 -> 00011101
+
+Now, determine the output for: 11011111",10011001,Binary Logic
+d065d320,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+tkwyekx jtqvikj luxkjt -> teacher studies forest
+xwccit iowpiakj tek cxipet dkf -> rabbit imagines the bright key
+tek yunuxlqn tqxtnk yxkwtkj -> the colorful turtle creates
+rxiaykjj gxitkj iajivk uykwa -> princess writes inside ocean
+Now, decrypt the following text: jtqvkat lunnugj tek owpiywn pwxvka",student follows the magical garden,Text Cipher
+d069bd12,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.43s, distance = 35.0 m
+For t = 2.44s, distance = 17.71 m
+For t = 4.9s, distance = 71.42 m
+For t = 4.59s, distance = 62.67 m
+Now, determine the falling distance for t = 1.57s given d = 0.5*g*t^2.",7.33,Decimal Math
+d06ab558,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+25.77 m becomes 43.44
+35.32 m becomes 59.54
+5.86 m becomes 9.88
+36.09 m becomes 60.84
+18.12 m becomes 30.55
+Now, convert the following measurement: 46.24 m",77.95,Decimal Math
+d074c5db,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+23.78 m becomes 42.76
+21.09 m becomes 37.93
+49.08 m becomes 88.26
+Now, convert the following measurement: 7.68 m",13.81,Decimal Math
+d076d135,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+61 -> LXI
+66 -> LXVI
+18 -> XVIII
+15 -> XV
+Now, write the number 49 in the Wonderland numeral system.",XLIX,Roman Numerals
+d07a1052,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+18.66 m becomes 30.82
+32.12 m becomes 53.05
+8.07 m becomes 13.33
+Now, convert the following measurement: 19.39 m",32.02,Decimal Math
+d080f2a8,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.99s, distance = 74.91 m
+For t = 1.74s, distance = 25.37 m
+For t = 3.61s, distance = 109.19 m
+For t = 4.58s, distance = 175.76 m
+Now, determine the falling distance for t = 1.37s given d = 0.5*g*t^2.",15.73,Decimal Math
+d082bc99,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+31 -> XXXI
+1 -> I
+78 -> LXXVIII
+11 -> XI
+65 -> LXV
+Now, write the number 85 in the Wonderland numeral system.",LXXXV,Roman Numerals
+d0853cbf,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+24.52 m becomes 27.16
+31.21 m becomes 34.57
+41.41 m becomes 45.87
+16.16 m becomes 17.90
+10.55 m becomes 11.69
+Now, convert the following measurement: 12.58 m",13.93,Decimal Math
+d08ef8d1,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00011000 -> 11000000
+10001111 -> 00011100
+10111001 -> 11001101
+10111010 -> 10010101
+01011101 -> 01001010
+10101000 -> 01000101
+11110101 -> 00001111
+11111110 -> 00110111
+10010000 -> 10000100
+00000111 -> 00011000
+
+Now, determine the output for: 11110111",00011111,Binary Logic
+d096a492,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+23*15 = 2361
+85*01 = 085
+71*68 = 2641
+99+55 = 5599
+Now, determine the result for: 98-33",-65,Symbol/Keyboard Shift
+d09b7685,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+23.35 m becomes 43.76
+39.38 m becomes 73.79
+34.28 m becomes 64.24
+Now, convert the following measurement: 19.75 m",37.01,Decimal Math
+d0a6832f,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.89s, distance = 34.53 m
+For t = 1.2s, distance = 5.95 m
+For t = 3.65s, distance = 55.07 m
+For t = 2.67s, distance = 29.47 m
+Now, determine the falling distance for t = 4.33s given d = 0.5*g*t^2.",77.5,Decimal Math
+d0b08b79,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.45s, distance = 108.88 m
+For t = 4.45s, distance = 181.14 m
+For t = 4.52s, distance = 186.89 m
+For t = 3.91s, distance = 139.85 m
+Now, determine the falling distance for t = 3.45s given d = 0.5*g*t^2.",108.88,Decimal Math
+d0b1e41a,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+)#*)# = )#)#
+)}-#"" = -$
+""$+`@ = ""$`@
+Now, determine the result for: #{*""!","#{""!",Symbol/Keyboard Shift
+d0b20175,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.34s, distance = 161.79 m
+For t = 1.81s, distance = 28.14 m
+For t = 3.98s, distance = 136.06 m
+For t = 1.27s, distance = 13.85 m
+Now, determine the falling distance for t = 2.93s given d = 0.5*g*t^2.",73.74,Decimal Math
+d0b6dc53,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+29.73 m becomes 54.76
+11.18 m becomes 20.59
+37.5 m becomes 69.08
+43.77 m becomes 80.63
+Now, convert the following measurement: 6.26 m",11.53,Decimal Math
+d0c0712f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+13 -> XIII
+78 -> LXXVIII
+75 -> LXXV
+65 -> LXV
+Now, write the number 96 in the Wonderland numeral system.",XCVI,Roman Numerals
+d0db0217,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.99s, distance = 25.93 m
+For t = 2.55s, distance = 42.58 m
+For t = 4.33s, distance = 122.77 m
+For t = 4.81s, distance = 151.49 m
+For t = 2.97s, distance = 57.76 m
+Now, determine the falling distance for t = 1.82s given d = 0.5*g*t^2.",21.69,Decimal Math
+d0dd2df7,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.45s, distance = 51.22 m
+For t = 1.71s, distance = 12.58 m
+For t = 1.15s, distance = 5.69 m
+Now, determine the falling distance for t = 1.93s given d = 0.5*g*t^2.",16.03,Decimal Math
+d0dd8e4e,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+35 -> XXXV
+76 -> LXXVI
+59 -> LIX
+61 -> LXI
+Now, write the number 7 in the Wonderland numeral system.",VII,Roman Numerals
+d0def878,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.92s, distance = 22.86 m
+For t = 1.02s, distance = 6.45 m
+For t = 3.24s, distance = 65.1 m
+Now, determine the falling distance for t = 4.54s given d = 0.5*g*t^2.",127.82,Decimal Math
+d0e1010b,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+''+^> = !^&
+>^+>! = !%^
+'#*>| = >}&$
+^'*%| = !$^#
+Now, determine the result for: |&*$|",!&&},Symbol/Keyboard Shift
+d0e13cee,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+46.4 m becomes 72.07
+22.03 m becomes 34.22
+10.11 m becomes 15.70
+5.78 m becomes 8.98
+Now, convert the following measurement: 28.73 m",44.62,Decimal Math
+d0ea0990,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+16 -> XVI
+73 -> LXXIII
+2 -> II
+58 -> LVIII
+2 -> II
+Now, write the number 37 in the Wonderland numeral system.",XXXVII,Roman Numerals
+d0ea0b5f,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01000010 -> 00000000
+11100111 -> 01111000
+11111111 -> 11111111
+00010010 -> 00000000
+00011100 -> 10000011
+10000010 -> 00100000
+10101001 -> 00110000
+01101101 -> 10011001
+
+Now, determine the output for: 10101101",10110001,Binary Logic
+d0ea94a2,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+ocg devpgh lheijgdd dggd -> the silver princess sees
+ocg mahs lheijgdd jhgaogd -> the dark princess creates
+kehm mhgayd ygddawg -> bird dreams message
+Now, decrypt the following text: siewco utvvtqd ocg qedg wahmgi",knight follows the wise garden,Text Cipher
+d0f0e1ed,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+16.79 m becomes 27.21
+12.87 m becomes 20.86
+37.15 m becomes 60.21
+Now, convert the following measurement: 43.13 m",69.90,Decimal Math
+d102679b,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+44.72 m becomes 50.06
+34.87 m becomes 39.03
+10.35 m becomes 11.59
+10.97 m becomes 12.28
+14.59 m becomes 16.33
+Now, convert the following measurement: 19.63 m",21.97,Decimal Math
+d1080c04,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+19.63 m becomes 21.88
+10.87 m becomes 12.12
+46.4 m becomes 51.72
+39.63 m becomes 44.17
+Now, convert the following measurement: 42.04 m",46.86,Decimal Math
+d10d6a1f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+29 -> XXIX
+89 -> LXXXIX
+44 -> XLIV
+Now, write the number 57 in the Wonderland numeral system.",LVII,Roman Numerals
+d10efb1f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+11 -> XI
+67 -> LXVII
+24 -> XXIV
+60 -> LX
+Now, write the number 20 in the Wonderland numeral system.",XX,Roman Numerals
+d10f3988,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+cpreib hiabc gzmibc qivzp -> dragon found beyond tower
+qoz jzfpzq cpreib fpzrqzj -> the secret dragon creates
+qoz jldyzp orqqzp hiddivj -> the silver hatter follows
+Now, decrypt the following text: qoz fdzyzp qapqdz hiabc",the clever turtle found,Text Cipher
+d1141de1,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+51 -> LI
+98 -> XCVIII
+69 -> LXIX
+87 -> LXXXVII
+85 -> LXXXV
+Now, write the number 17 in the Wonderland numeral system.",XVII,Roman Numerals
+d117113e,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10010011 -> 00000000
+00111111 -> 00001111
+00001000 -> 00000000
+10110110 -> 00001001
+11011010 -> 00100100
+00111100 -> 00001110
+10001101 -> 00000010
+00000110 -> 00000001
+
+Now, determine the output for: 01010101",00000000,Binary Logic
+d129b085,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+@\+!"" = `$$
+#\+>! = \@
+<@*>"" = @#`]
+!]*@] = #>``
+Now, determine the result for: !>+`""",##$,Symbol/Keyboard Shift
+d12ac19d,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+hfppc ampinpu ntp upampn rddz -> queen creates the secret book
+xskimj xinatpu cpim ldfcnisc -> wizard watches near mountain
+ntp jimz mirrsn xinatpu -> the dark rabbit watches
+unfjpcn unfjspu ntp agpbpm odmpun -> student studies the clever forest
+ntp qdgjpc npiatpm jmixu -> the golden teacher draws
+Now, decrypt the following text: hfppc xinatpu irdbp odmpun",queen watches above forest,Text Cipher
+d13302ca,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11010010 -> 01001010
+00011000 -> 00000011
+01100010 -> 01011100
+11010001 -> 00111010
+00011010 -> 00000011
+00000110 -> 11000000
+01100111 -> 11110100
+10001101 -> 11010001
+11001011 -> 01100001
+00100010 -> 01010100
+
+Now, determine the output for: 11101101",11110101,Binary Logic
+d137bdb0,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+ogj fomtypj blyp foxcljf -> the strange king studies
+ogj slfj nto mjtcf -> the wise cat reads
+ogj flzwjm bylpgo cmtsf -> the silver knight draws
+Now, decrypt the following text: bylpgo foxcljf ogj slfj ekkb",knight studies the wise book,Text Cipher
+d13e92ec,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+$^*&^ = $^&^
+@$+]$ = @$]$
+?`-&! = -?[
+&&+?! = &&?!
+!$-$! = ?@
+Now, determine the result for: @^-![",?&,Symbol/Keyboard Shift
+d14923e2,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.7s, distance = 76.49 m
+For t = 1.66s, distance = 15.4 m
+For t = 1.19s, distance = 7.91 m
+For t = 1.08s, distance = 6.52 m
+Now, determine the falling distance for t = 5.0s given d = 0.5*g*t^2.",139.69,Decimal Math
+d155a508,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11010011 -> 00100111
+00110001 -> 10111011
+11000001 -> 01000111
+01101111 -> 11001111
+00000000 -> 11111111
+11110111 -> 11101111
+11000100 -> 11101111
+
+Now, determine the output for: 11001001",01010110,Binary Logic
+d15c3b07,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+47 -> XLVII
+53 -> LIII
+29 -> XXIX
+2 -> II
+75 -> LXXV
+Now, write the number 10 in the Wonderland numeral system.",X,Roman Numerals
+d1611217,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+winsultt cdvsq ns enjigih -> princess found in library
+mvlls tovqnlt gjdfl adsqliegsq -> queen studies above wonderland
+anygiq qigat gjdfl fneegpl -> wizard draws above village
+oxl pdeqls xgooli ainolt -> the golden hatter writes
+ugo tllt zlh -> cat sees key
+Now, decrypt the following text: qigpds cdeedat jlhdsq rdvsogns",dragon follows beyond mountain,Text Cipher
+d162c3d8,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.04s, distance = 34.34 m
+For t = 3.67s, distance = 111.14 m
+For t = 1.08s, distance = 9.62 m
+For t = 4.2s, distance = 145.56 m
+Now, determine the falling distance for t = 3.21s given d = 0.5*g*t^2.",85.03,Decimal Math
+d165af22,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+28.66 m becomes 22.74
+34.14 m becomes 27.09
+21.18 m becomes 16.80
+8.03 m becomes 6.37
+20.38 m becomes 16.17
+Now, convert the following measurement: 18.35 m",14.56,Decimal Math
+d17632d2,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+41<21 = 2
+53&51 = 525
+23&09 = 0882
+25<51 = 7
+Now, determine the result for: 38\29",571,Integer Math
+d1767dbe,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+13.79 m becomes 22.01
+46.62 m becomes 74.43
+18.78 m becomes 29.98
+20.35 m becomes 32.49
+43.56 m becomes 69.54
+Now, convert the following measurement: 9.85 m",15.72,Decimal Math
+d1770b73,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.12s, distance = 25.21 m
+For t = 1.22s, distance = 3.86 m
+For t = 3.45s, distance = 30.83 m
+For t = 4.64s, distance = 55.76 m
+Now, determine the falling distance for t = 2.81s given d = 0.5*g*t^2.",20.45,Decimal Math
+d17d3a7a,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+29-52 = 76
+18>29 = 2918
+55>11 = 1155
+Now, determine the result for: 66-67",-01,Symbol/Keyboard Shift
+d19be23b,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+93 -> XCIII
+39 -> XXXIX
+30 -> XXX
+52 -> LII
+Now, write the number 12 in the Wonderland numeral system.",XII,Roman Numerals
+d1a67a7b,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.21s, distance = 133.06 m
+For t = 2.28s, distance = 39.03 m
+For t = 1.07s, distance = 8.6 m
+Now, determine the falling distance for t = 1.96s given d = 0.5*g*t^2.",28.84,Decimal Math
+d1b8c81c,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.69s, distance = 22.82 m
+For t = 2.46s, distance = 19.09 m
+For t = 2.89s, distance = 26.34 m
+For t = 3.9s, distance = 47.97 m
+For t = 2.38s, distance = 17.87 m
+Now, determine the falling distance for t = 1.03s given d = 0.5*g*t^2.",3.35,Decimal Math
+d1bd7478,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+89$90 = 8010
+88:77 = 11
+10|87 = 98
+41|87 = 129
+Now, determine the result for: 37:67",30,Integer Math
+d1c3ed77,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11100101 -> 11111100
+01100010 -> 11111110
+00001100 -> 11111111
+11001010 -> 11111101
+00000000 -> 11111111
+10110110 -> 11111111
+11110011 -> 11111110
+
+Now, determine the output for: 01000010",11111110,Binary Logic
+d1c6beb0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+))})% = })
+|\?'> = '%[|
+/>`/{ = [{'
+Now, determine the result for: \\`%'",|/,Symbol/Keyboard Shift
+d1c8d740,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+opmmuk anpdalur pkqwlz gprmbu -> hatter imagines around castle
+rmwzulm goprur npe -> student chases map
+iald spmgour zqqk -> king watches door
+opmmuk gkupmur mou njrmukaqwr yqqi -> hatter creates the mysterious book
+Now, decrypt the following text: opmmuk skamur mou njrmukaqwr npe",hatter writes the mysterious map,Text Cipher
+d1d0211f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+66 -> LXVI
+62 -> LXII
+30 -> XXX
+Now, write the number 66 in the Wonderland numeral system.",LXVI,Roman Numerals
+d1e79ef8,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+yonrkjo tdnjr oek gayokpvdny yodpa -> student found the mysterious story
+yonrkjo vgwcvjky gkyywck -> student imagines message
+hwo rpwiy jkwp dhkwj -> cat draws near ocean
+onpolk rvyhdskpy jkwp hwsk -> turtle discovers near cave
+Now, decrypt the following text: oek hdldptnl yonrkjo pkwry",the colorful student reads,Text Cipher
+d1ecdd11,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00011011 -> 00100010
+11000111 -> 10001000
+01110110 -> 11001100
+01101111 -> 11001100
+00111001 -> 00100010
+10001111 -> 00010000
+11101110 -> 11011100
+11001001 -> 00010000
+11111110 -> 11011100
+
+Now, determine the output for: 01100111",11001100,Binary Logic
+d1f80c94,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+78 -> LXXVIII
+92 -> XCII
+73 -> LXXIII
+2 -> II
+Now, write the number 75 in the Wonderland numeral system.",LXXV,Roman Numerals
+d1fec46f,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+qkyz umkvfl kylkjf klxwyj -> king writes inside island
+vgf twzkbwx akmj jklboifml -> the magical bird discovers
+jmwzoy umkvfl vgf zoxjfy lfbmfv -> dragon writes the golden secret
+toclf bmfwvfl vgf zoxjfy aooq -> mouse creates the golden book
+Now, decrypt the following text: vgf wybkfyv wxkbf bgwlfl",the ancient alice chases,Text Cipher
+d1ff4b0b,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.14s, distance = 44.2 m
+For t = 2.24s, distance = 48.43 m
+For t = 2.41s, distance = 56.06 m
+For t = 3.48s, distance = 116.89 m
+For t = 3.48s, distance = 116.89 m
+Now, determine the falling distance for t = 1.03s given d = 0.5*g*t^2.",10.24,Decimal Math
+d202a876,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+mbtmes silertsz vul -> turtle explores map
+mds cgzs ptunrq hduzsz -> the wise dragon chases
+ltgqhszz zssz bqpst rhsuq -> princess sees under ocean
+mds hbtgrbz dummst tsupz -> the curious hatter reads
+mds ktgndm ueghs pgzhrostz -> the bright alice discovers
+Now, decrypt the following text: fbssq xreercz gqzgps zhdrre",queen follows inside school,Text Cipher
+d204b9cc,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+69%51 = 18
+11*77 = 648
+81*94 = 188
+22*12 = 164
+49)04 = 431
+Now, determine the result for: 75)57",231,Integer Math
+d20e766d,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.41s, distance = 8.05 m
+For t = 4.14s, distance = 69.38 m
+For t = 2.02s, distance = 16.52 m
+For t = 3.71s, distance = 55.72 m
+Now, determine the falling distance for t = 3.09s given d = 0.5*g*t^2.",38.65,Decimal Math
+d20e7c41,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.0s, distance = 86.4 m
+For t = 4.64s, distance = 116.25 m
+For t = 2.95s, distance = 46.99 m
+Now, determine the falling distance for t = 4.8s given d = 0.5*g*t^2.",124.41,Decimal Math
+d211d3f8,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.4s, distance = 60.69 m
+For t = 3.69s, distance = 42.68 m
+For t = 3.89s, distance = 47.44 m
+Now, determine the falling distance for t = 1.25s given d = 0.5*g*t^2.",4.9,Decimal Math
+d212aa05,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+faxgnw xkigxaes wne dhxgnw gihoea -> knight imagines the bright garden
+kcqse thxwes kxhhch -> mouse writes mirror
+dxho lheiwes ihcqao mchesw -> bird creates around forest
+hiddxw ohits qaoeh uijile -> rabbit draws under palace
+swqoeaw heios qaoeh kcqawixa -> student reads under mountain
+Now, decrypt the following text: wne kigxlij zqeea tiwlnes",the magical queen watches,Text Cipher
+d2198656,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+64 -> LXIV
+70 -> LXX
+48 -> XLVIII
+3 -> III
+Now, write the number 66 in the Wonderland numeral system.",LXVI,Roman Numerals
+d21c7677,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+16#56 = 4693
+05>83 = 21>
+26>28 = 02
+Now, determine the result for: 94#19",8544,Integer Math
+d22e10ef,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+oant rmakue ivcxu ewgccz -> king writes above school
+kgu wbmacbe rajimy wgieue -> the curious wizard chases
+ymitcn alitanue kgu inwaunk yccm -> dragon imagines the ancient door
+kuiwgum yaewcxume aneayu xizzud -> teacher discovers inside valley
+fmanwuee ymire wiekzu -> princess draws castle
+Now, decrypt the following text: ekbyunk rikwgue lif",student watches map,Text Cipher
+d22f2d08,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+97*75 = 22
+73?77 = 151
+89[83 = 7386
+Now, determine the result for: 47*73",*26,Symbol/Keyboard Shift
+d23b8633,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.59s, distance = 82.4 m
+For t = 2.01s, distance = 25.83 m
+For t = 3.0s, distance = 57.54 m
+Now, determine the falling distance for t = 1.27s given d = 0.5*g*t^2.",10.31,Decimal Math
+d23f4166,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+{]-{{ = )
+}@*>> = })]|
+)>->] = {@
+Now, determine the result for: '}*{@",{|)@,Symbol/Keyboard Shift
+d2503f8b,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00100111 -> 00100110
+10110110 -> 11011110
+00101000 -> 10111111
+00101010 -> 10111011
+00110001 -> 00000111
+00001101 -> 01100011
+00011110 -> 11001111
+01100011 -> 10001100
+01110100 -> 00100111
+00000000 -> 11111111
+
+Now, determine the output for: 11010010",00111010,Binary Logic
+d250fcc5,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+%{*!) = }''{
+?)*)) = }'<)
+%)*)% = {?!%
+<{-)? = ?""
+Now, determine the result for: '&-)<",<%,Symbol/Keyboard Shift
+d25a49a0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+}""+?"" = |{
+""?-|? = &
+{{*{/ = ^{${
+|""*^^ = {/&
+Now, determine the result for: &{-{|",}},Symbol/Keyboard Shift
+d25d3b5f,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10000010 -> 00100010
+11001111 -> 11110011
+00010100 -> 01000000
+10011111 -> 11110010
+01011010 -> 10100001
+01101000 -> 10000001
+11010101 -> 01010011
+00100000 -> 00000000
+00101010 -> 10100000
+01000011 -> 00110001
+
+Now, determine the output for: 11111110",11100011,Binary Logic
+d26230fc,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.99s, distance = 58.03 m
+For t = 2.04s, distance = 27.01 m
+For t = 3.65s, distance = 86.48 m
+For t = 4.6s, distance = 137.35 m
+For t = 3.7s, distance = 88.86 m
+Now, determine the falling distance for t = 2.54s given d = 0.5*g*t^2.",41.88,Decimal Math
+d2695f15,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00001100 -> 00110000
+11101010 -> 00101011
+00010100 -> 01010000
+01011000 -> 01100001
+01010101 -> 00010101
+00101110 -> 00111000
+00011111 -> 10111100
+10000101 -> 01010110
+10001001 -> 01100110
+
+Now, determine the output for: 10001111",11111110,Binary Logic
+d26cb122,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+2 -> II
+47 -> XLVII
+95 -> XCV
+66 -> LXVI
+80 -> LXXX
+Now, write the number 2 in the Wonderland numeral system.",II,Roman Numerals
+d26f22c3,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11011000 -> 11001110
+01010100 -> 00010111
+00011101 -> 00010101
+10010110 -> 10110110
+01010000 -> 01011111
+10111110 -> 01100111
+00111010 -> 00101011
+
+Now, determine the output for: 10010011",11101100,Binary Logic
+d27473b8,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+27.23 m becomes 46.55
+7.38 m becomes 12.62
+20.56 m becomes 35.15
+27.6 m becomes 47.18
+Now, convert the following measurement: 20.22 m",34.57,Decimal Math
+d290b24e,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101100 -> 01101110
+01010101 -> 10100000
+11000011 -> 00000110
+00010001 -> 10001010
+00011010 -> 11010011
+00000100 -> 00100000
+11100111 -> 00100011
+11001011 -> 01000111
+11110110 -> 10101001
+10000001 -> 00011100
+
+Now, determine the output for: 00101011",01011100,Binary Logic
+d2957330,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+39.77 m becomes 47.35
+40.8 m becomes 48.58
+40.95 m becomes 48.76
+Now, convert the following measurement: 46.07 m",54.85,Decimal Math
+d29824cf,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.95s, distance = 73.08 m
+For t = 2.99s, distance = 41.88 m
+For t = 3.27s, distance = 50.09 m
+For t = 2.36s, distance = 26.09 m
+For t = 2.79s, distance = 36.46 m
+Now, determine the falling distance for t = 3.12s given d = 0.5*g*t^2.",45.6,Decimal Math
+d29d899d,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+20 -> XX
+58 -> LVIII
+11 -> XI
+Now, write the number 48 in the Wonderland numeral system.",XLVIII,Roman Numerals
+d29e19a4,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+>&]?\ = ]&:
+?}$|? = #}:
+&}$>} = ?\
+|\+?| = |^#|
+Now, determine the result for: |'$>'",?|,Symbol/Keyboard Shift
+d29f786b,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+98 -> XCVIII
+98 -> XCVIII
+61 -> LXI
+38 -> XXXVIII
+24 -> XXIV
+Now, write the number 79 in the Wonderland numeral system.",LXXIX,Roman Numerals
+d2a6a864,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.42s, distance = 64.3 m
+For t = 3.22s, distance = 57.0 m
+For t = 1.66s, distance = 15.15 m
+For t = 3.21s, distance = 56.64 m
+For t = 2.74s, distance = 41.27 m
+Now, determine the falling distance for t = 2.34s given d = 0.5*g*t^2.",30.1,Decimal Math
+d2ac699b,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10000010 -> 00011000
+10111111 -> 11110011
+01001110 -> 01110100
+11110010 -> 10011111
+00100010 -> 00010010
+00101110 -> 01110010
+00101011 -> 01011010
+00101111 -> 01111010
+11011101 -> 11100101
+
+Now, determine the output for: 00110001",10001011,Binary Logic
+d2b4560f,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00010100 -> 01010010
+11111000 -> 11111111
+00011100 -> 01110011
+11010011 -> 01010110
+01010111 -> 01010110
+11001000 -> 00111001
+10110000 -> 11010110
+11011000 -> 01111011
+
+Now, determine the output for: 01001000",00101001,Binary Logic
+d2b97186,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+75 -> LXXV
+10 -> X
+6 -> VI
+Now, write the number 96 in the Wonderland numeral system.",XCVI,Roman Numerals
+d2d230d5,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101111 -> 11100001
+01011101 -> 10100001
+10001110 -> 11000010
+10001010 -> 01000010
+10111011 -> 01100010
+00111010 -> 01000000
+00010000 -> 00000000
+
+Now, determine the output for: 00000011",01100000,Binary Logic
+d2d2de70,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.62s, distance = 27.93 m
+For t = 3.66s, distance = 54.5 m
+For t = 2.86s, distance = 33.28 m
+For t = 2.21s, distance = 19.87 m
+Now, determine the falling distance for t = 2.71s given d = 0.5*g*t^2.",29.88,Decimal Math
+d2d8c935,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+omcdru nutacin uri nulfmdi xtkkyi -> knight studies the strange puzzle
+alfdjm alfhn tmail cnyfma -> dragon draws under island
+uri pyiwil fycpi acnpjwiln -> the clever alice discovers
+Now, decrypt the following text: uri ptlcjtn nutaimu ejyyjhn",the curious student follows,Text Cipher
+d2fc4490,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11101110 -> 10011111
+00011010 -> 10100011
+01101111 -> 10011111
+11110001 -> 11011111
+11100001 -> 10111111
+11111111 -> 11111011
+00101101 -> 00010001
+00101011 -> 00000101
+00100000 -> 00111111
+10011011 -> 10100000
+
+Now, determine the output for: 11001101",01010110,Binary Logic
+d2fe9d04,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+\):>\ = >/)|
+%\`""> = `|""
+\/+\) = \/\)
+Now, determine the result for: >%:<""",)}),Symbol/Keyboard Shift
+d2fea2ca,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+osttnm rxserqnb rq zyqvnmjsqv -> hatter imagines in wonderland
+msccrt zsthonb tomyaeo yhnsq -> rabbit watches through ocean
+hst nfdjymnb aqvnm psjjnw -> cat explores under valley
+Now, decrypt the following text: msccrt mnsvb ton sqhrnqt xsd",rabbit reads the ancient map,Text Cipher
+d2ff6b6f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+83 -> LXXXIII
+15 -> XV
+21 -> XXI
+Now, write the number 44 in the Wonderland numeral system.",XLIV,Roman Numerals
+d300a576,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+bdzj ehgam vfu jpteuz buc -> king draws the golden key
+vfu eghb vugifuh qpsze -> the dark teacher found
+vfu ishdpsm vshvtu edmipwuhm -> the curious turtle discovers
+Now, decrypt the following text: gtdiu ahdvum ghpsze jgheuz",alice writes around garden,Text Cipher
+d303ae8e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+55-42 = 13
+84-17 = -32
+23+71 = 05
+44-19 = -74
+Now, determine the result for: 86+42",39,Integer Math
+d304eec8,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.37s, distance = 33.85 m
+For t = 1.91s, distance = 21.98 m
+For t = 4.48s, distance = 120.95 m
+For t = 1.4s, distance = 11.81 m
+For t = 2.31s, distance = 32.16 m
+Now, determine the falling distance for t = 2.83s given d = 0.5*g*t^2.",48.26,Decimal Math
+d3092ac1,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+43*39 = 1613
+29*41 = 7821
+36*02 = 9521
+67-44 = 23
+16*99 = 8306
+Now, determine the result for: 92-63",-7,Symbol/Keyboard Shift
+d3242e0c,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+89 -> LXXXIX
+62 -> LXII
+49 -> XLIX
+89 -> LXXXIX
+Now, write the number 52 in the Wonderland numeral system.",LII,Roman Numerals
+d34446f5,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.65s, distance = 117.72 m
+For t = 3.75s, distance = 76.56 m
+For t = 3.47s, distance = 65.55 m
+Now, determine the falling distance for t = 4.55s given d = 0.5*g*t^2.",112.71,Decimal Math
+d3461858,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+40 -> XL
+53 -> LIII
+34 -> XXXIV
+28 -> XXVIII
+Now, write the number 23 in the Wonderland numeral system.",XXIII,Roman Numerals
+d3492ebf,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.8s, distance = 116.26 m
+For t = 4.35s, distance = 152.35 m
+For t = 1.09s, distance = 9.57 m
+For t = 2.75s, distance = 60.89 m
+For t = 2.77s, distance = 61.78 m
+Now, determine the falling distance for t = 3.63s given d = 0.5*g*t^2.",106.09,Decimal Math
+d34ac20d,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+21.73 m becomes 36.49
+5.05 m becomes 8.48
+13.01 m becomes 21.85
+25.87 m becomes 43.45
+41.33 m becomes 69.41
+Now, convert the following measurement: 9.12 m",15.32,Decimal Math
+d350828e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+?>#""> = {|
+/|#(| = ""|
+<""[}! = ((>
+}"":>/ = !//|
+!>[""| = >>
+Now, determine the result for: /{:""|",}!||,Symbol/Keyboard Shift
+d352064b,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+21.89 m becomes 29.87
+31.51 m becomes 43.00
+39.89 m becomes 54.44
+7.43 m becomes 10.14
+Now, convert the following measurement: 33.96 m",46.34,Decimal Math
+d3552bf9,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.31s, distance = 74.87 m
+For t = 1.01s, distance = 6.97 m
+For t = 4.83s, distance = 159.42 m
+For t = 3.01s, distance = 61.91 m
+For t = 3.18s, distance = 69.1 m
+Now, determine the falling distance for t = 1.27s given d = 0.5*g*t^2.",11.02,Decimal Math
+d35b279d,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.86s, distance = 23.91 m
+For t = 2.62s, distance = 47.44 m
+For t = 4.37s, distance = 131.97 m
+For t = 3.17s, distance = 69.44 m
+Now, determine the falling distance for t = 1.89s given d = 0.5*g*t^2.",24.69,Decimal Math
+d3926533,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+57 -> LVII
+45 -> XLV
+78 -> LXXVIII
+77 -> LXXVII
+65 -> LXV
+Now, write the number 43 in the Wonderland numeral system.",XLIII,Roman Numerals
+d3a291ee,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+71 -> LXXI
+60 -> LX
+74 -> LXXIV
+48 -> XLVIII
+42 -> XLII
+Now, write the number 6 in the Wonderland numeral system.",VI,Roman Numerals
+d3b20e29,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+59-11 = 48
+91-22 = -3
+03+35 = 3503
+15+69 = 6915
+Now, determine the result for: 22+39",3922,Integer Math
+d3bb9253,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+cwu dfmouz ntydu dcyrfud -> the silver mouse studies
+kyuul pzuscud fl ofmmsvu -> queen creates in village
+bzflpudd pwsdud atzudc -> princess chases forest
+dcyrulc rfdptouzd czusdyzu -> student discovers treasure
+hfeszr atylr cwu dczslvu byeemu -> wizard found the strange puzzle
+Now, decrypt the following text: rzsvtl pwsdud ylruz fdmslr",dragon chases under island,Text Cipher
+d3c1d2fb,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+{]!%/ = %""!
+"":!#: = /
+^^>:/ = (((
+Now, determine the result for: ^:!]#",)/,Symbol/Keyboard Shift
+d3c2eac5,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.79s, distance = 72.8 m
+For t = 2.56s, distance = 61.29 m
+For t = 2.75s, distance = 70.73 m
+For t = 1.14s, distance = 12.15 m
+For t = 1.38s, distance = 17.81 m
+Now, determine the falling distance for t = 3.88s given d = 0.5*g*t^2.",140.8,Decimal Math
+d3c6596e,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101101 -> 10110110
+10111000 -> 01011100
+01111000 -> 00111100
+10110110 -> 01011011
+11000100 -> 01100010
+00111000 -> 00011100
+00010100 -> 00001010
+10011110 -> 01001111
+10110001 -> 11011000
+00101101 -> 10010110
+
+Now, determine the output for: 01110101",10111010,Binary Logic
+d3c6f8e4,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+wijjx jgmrnpjv fjl -> queen explores key
+vsibjxs qkszejv yjvvkhj -> student watches message
+sipsrj vsibdjv ixbjp zkoj -> turtle studies under cave
+sej cpdhes pkccds vjjv -> the bright rabbit sees
+sej bkpf ynivj tnixb -> the dark mouse found
+Now, decrypt the following text: krdzj qpdsjv kpnixb qnxbjprkxb",alice writes around wonderland,Text Cipher
+d3d30b86,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+%?*$"" = )$
+?)*?) = }""
+$)+<% = }%!}
+Now, determine the result for: !?+!$",!!$,Symbol/Keyboard Shift
+d3d630b9,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01011100 -> 00101000
+00000111 -> 00000010
+00111110 -> 00011100
+00010101 -> 00001010
+00000101 -> 00000010
+10111001 -> 01010000
+01110111 -> 10101010
+01110010 -> 00100000
+10110011 -> 01000001
+01000111 -> 10000010
+
+Now, determine the output for: 01000100",00000000,Binary Logic
+d3d82844,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+44.43 m becomes 34.00
+11.9 m becomes 9.11
+19.62 m becomes 15.01
+Now, convert the following measurement: 19.33 m",14.79,Decimal Math
+d3daee34,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+5.94 m becomes 3.14
+14.65 m becomes 7.75
+16.14 m becomes 8.54
+16.09 m becomes 8.51
+45.81 m becomes 24.23
+Now, convert the following measurement: 5.18 m",2.74,Decimal Math
+d3f8c793,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.76s, distance = 23.8 m
+For t = 4.21s, distance = 55.38 m
+For t = 2.88s, distance = 25.92 m
+For t = 4.71s, distance = 69.32 m
+For t = 1.32s, distance = 5.44 m
+Now, determine the falling distance for t = 4.03s given d = 0.5*g*t^2.",50.75,Decimal Math
+d40112ae,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+mziear svnnvml uelhno -> wizard follows castle
+hxo lhaeqdo xehhoa ogwnvaol -> the strange hatter explores
+jbooq lool hxavbdx zlneqr -> queen sees through island
+fqzdxh mehuxol etvko weneuo -> knight watches above palace
+enzuo zcedzqol etvko dearoq -> alice imagines above garden
+Now, decrypt the following text: hoeuxoa uaoehol wvhzvq",teacher creates potion,Text Cipher
+d407570e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+}|+#| = |%|
+()+|( = |||
+!|+|% = '%
+#|+^' = ||'
+Now, determine the result for: (^*#&",)}}&,Symbol/Keyboard Shift
+d408af38,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11110010 -> 10000111
+10011011 -> 00010110
+10011001 -> 00000010
+00000011 -> 00000000
+11000100 -> 00000010
+00010101 -> 00101000
+10110001 -> 00000010
+01001010 -> 00010000
+
+Now, determine the output for: 11110001",10000011,Binary Logic
+d40b3aa3,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11110100 -> 00000010
+10000100 -> 00000010
+00111001 -> 00000000
+01000110 -> 00000001
+11010000 -> 00000000
+00111010 -> 00000000
+00000010 -> 00000000
+
+Now, determine the output for: 10101100",00000010,Binary Logic
+d40ce15d,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01011011 -> 01100111
+01101100 -> 10111101
+11100011 -> 10010000
+10011100 -> 01100011
+10111100 -> 11100111
+01110111 -> 11010010
+11010011 -> 01010110
+11111100 -> 11101111
+10001010 -> 00111001
+
+Now, determine the output for: 00000100",00010000,Binary Logic
+d414f1df,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+mgp eugqc cpnei -> cat reads story
+rnjcu bgpmkuc wx mgcpvu -> mouse watches in castle
+pku yewskp tewxmucc cuuc -> the bright princess sees
+Now, decrypt the following text: pku kwqqux bwogeq qwcmnfuec",the hidden wizard discovers,Text Cipher
+d422604a,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+bak rpmbkqeiom vzeyab jiozd -> the mysterious knight found
+awbbkq tqkwbkm baqioya xizdkqlwzd -> hatter creates through wonderland
+awbbkq jillixm wqiozd jiqkmb -> hatter follows around forest
+bak yildkz riomk knfliqkm -> the golden mouse explores
+Now, decrypt the following text: boqblk mbodekm bak mktqkb vkp",turtle studies the secret key,Text Cipher
+d42dc469,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+87 -> LXXXVII
+11 -> XI
+70 -> LXX
+Now, write the number 40 in the Wonderland numeral system.",XL,Roman Numerals
+d4377d71,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.8s, distance = 90.74 m
+For t = 3.25s, distance = 66.38 m
+For t = 1.49s, distance = 13.95 m
+For t = 4.23s, distance = 112.44 m
+For t = 3.08s, distance = 59.61 m
+Now, determine the falling distance for t = 2.25s given d = 0.5*g*t^2.",31.81,Decimal Math
+d441b4aa,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+ixjebxr gxxg ibx gxerxi irxjgarx -> teacher sees the secret treasure
+eji rxjlg ibx tygx dxggjux -> cat reads the wise message
+hyzu gxxg lffr -> king sees door
+Now, decrypt the following text: ibx cryubi hzyubi erxjixg",the bright knight creates,Text Cipher
+d4483d51,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+56+14 = 601
+74-71 = 03
+91*88 = 1761
+84*27 = 5543
+76-16 = 6
+Now, determine the result for: 33*87",3752,Integer Math
+d44b77f7,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.64s, distance = 19.44 m
+For t = 2.03s, distance = 11.49 m
+For t = 4.13s, distance = 47.56 m
+Now, determine the falling distance for t = 3.1s given d = 0.5*g*t^2.",26.8,Decimal Math
+d44ef285,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+34*24 = 5081
+86*08 = 9345
+51*44 = 956
+14-43 = 7
+Now, determine the result for: 01*98",988,Integer Math
+d4519f28,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+dfgyov lnnl pnllyrn -> wizard sees message
+lxjvnix lnnl unhqiv ryovni -> student sees beyond garden
+dfgyov fpyrfinl xtn vyoa kqxfqi -> wizard imagines the dark potion
+tyxxno vonypl bqonlx -> hatter dreams forest
+Now, decrypt the following text: xjoxmn fpyrfinl xonyljon",turtle imagines treasure,Text Cipher
+d452141e,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11001101 -> 10011001
+01111010 -> 11110101
+00101000 -> 01010000
+01101101 -> 11011011
+11011100 -> 10111011
+00110010 -> 01100100
+01001101 -> 10011011
+11100010 -> 11000111
+11110001 -> 11100001
+
+Now, determine the output for: 01111101",11111011,Binary Logic
+d4535e4a,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+33 -> XXXIII
+37 -> XXXVII
+48 -> XLVIII
+34 -> XXXIV
+47 -> XLVII
+Now, write the number 21 in the Wonderland numeral system.",XXI,Roman Numerals
+d45dc67f,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+{?:'@ = ?
+{!:%' = (%
+%|""(| = (('(
+`?""?% = ]!`@
+!(:?% = '{
+Now, determine the result for: %|}|'",(%(,Symbol/Keyboard Shift
+d4612468,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01000101 -> 00000000
+01000100 -> 00000000
+11111011 -> 00000001
+01101000 -> 00000000
+10000001 -> 00000001
+01100101 -> 00000000
+10000101 -> 00000001
+01001010 -> 00000000
+01101011 -> 00000000
+
+Now, determine the output for: 01011000",00000000,Binary Logic
+d46a570b,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+84 -> LXXXIV
+85 -> LXXXV
+92 -> XCII
+61 -> LXI
+48 -> XLVIII
+Now, write the number 14 in the Wonderland numeral system.",XIV,Roman Numerals
+d46df3b0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+42(21 = 881
+96$83 = 9683
+38(69 = 2621
+15(42 = 629
+Now, determine the result for: 86(46",3955,Integer Math
+d46f3a25,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00110001 -> 01000110
+10000011 -> 00000100
+00111001 -> 01100110
+01110100 -> 11001000
+10100010 -> 00000100
+00100001 -> 00000100
+01110101 -> 11001110
+01000011 -> 00001100
+11101011 -> 10011101
+01000001 -> 00000000
+
+Now, determine the output for: 00010010",00000000,Binary Logic
+d480fabc,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+90 -> XC
+34 -> XXXIV
+65 -> LXV
+Now, write the number 13 in the Wonderland numeral system.",XIII,Roman Numerals
+d48fd9b2,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+84 -> LXXXIV
+58 -> LVIII
+40 -> XL
+Now, write the number 33 in the Wonderland numeral system.",XXXIII,Roman Numerals
+d490911e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+91[83 = 175
+35?46 = 3546
+75[57 = 133
+Now, determine the result for: 40[98",139,Integer Math
+d49d2838,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+70 -> LXX
+92 -> XCII
+87 -> LXXXVII
+67 -> LXVII
+14 -> XIV
+Now, write the number 73 in the Wonderland numeral system.",LXXIII,Roman Numerals
+d4b08884,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+10$38 = 8
+46@33 = 1518
+95[44 = 138
+37@53 = 1961
+Now, determine the result for: 80$13",2,Integer Math
+d4b85539,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+gjc eqxgclpotx npswlk cfibolcx -> the mysterious wizard explores
+jwggcl cfibolcx gjc ytlpotx ylqxgwb -> hatter explores the curious crystal
+zplk nwgyjcx pv dolcxg -> bird watches in forest
+hvpujg pewupvcx gjc ewupywb epllol -> knight imagines the magical mirror
+hvpujg klcwex gjc npxc itssbc -> knight dreams the wise puzzle
+Now, decrypt the following text: rtccv cfibolcx wzomc pxbwvk",queen explores above island,Text Cipher
+d4bea0cd,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+43.96 m becomes 70.38
+47.98 m becomes 76.81
+32.7 m becomes 52.35
+36.79 m becomes 58.90
+24.42 m becomes 39.10
+Now, convert the following measurement: 9.83 m",15.74,Decimal Math
+d4d4a2c2,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.63s, distance = 56.96 m
+For t = 3.13s, distance = 80.68 m
+For t = 2.02s, distance = 33.6 m
+Now, determine the falling distance for t = 4.75s given d = 0.5*g*t^2.",185.8,Decimal Math
+d4d7bca5,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+44.45 m becomes 73.66
+30.11 m becomes 49.90
+41.96 m becomes 69.53
+Now, convert the following measurement: 19.82 m",32.84,Decimal Math
+d4dde366,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+lhaazu uzhrm alz wymz mavuc -> hatter reads the wise story
+jbytla whailzm mziuza -> knight watches secret
+uhkkya whailzm bzhu milvvn -> rabbit watches near school
+aduanz yshtybzm aluvdtl avwzu -> turtle imagines through tower
+Now, decrypt the following text: iha whailzm ybmyrz qvuzma",cat watches inside forest,Text Cipher
+d4e29ed7,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10101101 -> 10001011
+11101011 -> 01011010
+11001110 -> 11110011
+10110100 -> 10101101
+00010001 -> 00100100
+00011011 -> 01100110
+00101011 -> 01101010
+10011010 -> 01100110
+01110010 -> 01011100
+
+Now, determine the output for: 01101111",11111011,Binary Logic
+d4f1257b,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+yfjhem jwihjfrd mer dronrm onxdmiv -> knight imagines the secret crystal
+yfjhem tgkfc mer dronrm yrx -> knight found the secret key
+mer oknjgkd yfjhem drrd -> the curious knight sees
+mer ogvgntkv mknmvr jwihjfrd -> the colorful turtle imagines
+yfjhem cjdogurnd frin tgnrdm -> knight discovers near forest
+Now, decrypt the following text: mrioern cniad oidmvr",teacher draws castle,Text Cipher
+d50683b4,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11010001 -> 00111010
+10010011 -> 01110010
+11101111 -> 11111101
+11110100 -> 10011110
+01110101 -> 10101110
+11111011 -> 01111111
+11111101 -> 10111111
+01110100 -> 10001110
+11111000 -> 00011111
+
+Now, determine the output for: 00110001",00100110,Binary Logic
+d5071155,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10110110 -> 00001101
+00111011 -> 00000110
+00011101 -> 00000111
+01000000 -> 00010000
+00001010 -> 10000010
+00010010 -> 00000100
+11011011 -> 00100110
+01101000 -> 00011010
+00011011 -> 00000110
+
+Now, determine the output for: 01010010",00000100,Binary Logic
+d50746e7,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00110010 -> 00100011
+11100011 -> 00111110
+01100010 -> 00100110
+00000001 -> 00010000
+11000100 -> 01001100
+11001110 -> 11001100
+01011101 -> 10000101
+01101101 -> 01000110
+
+Now, determine the output for: 00101100",01000010,Binary Logic
+d50a479c,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.35s, distance = 58.37 m
+For t = 2.27s, distance = 26.8 m
+For t = 2.08s, distance = 22.5 m
+Now, determine the falling distance for t = 2.09s given d = 0.5*g*t^2.",22.72,Decimal Math
+d5142ee5,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+9.98 m becomes 19.83
+5.94 m becomes 11.81
+48.34 m becomes 96.07
+32.16 m becomes 63.92
+20.13 m becomes 40.01
+Now, convert the following measurement: 47.29 m",93.99,Decimal Math
+d515bcf6,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+49 -> XLIX
+36 -> XXXVI
+24 -> XXIV
+40 -> XL
+Now, write the number 36 in the Wonderland numeral system.",XXXVI,Roman Numerals
+d5220697,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11110011 -> 11111100
+00011010 -> 11010110
+11010001 -> 11111100
+11111001 -> 11111110
+10110010 -> 10111100
+11001000 -> 01110010
+10101000 -> 01101010
+00010000 -> 10000100
+00001001 -> 01001010
+
+Now, determine the output for: 01011101",11111111,Binary Logic
+d527f819,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+20.17 m becomes 13.62
+39.12 m becomes 26.42
+23.61 m becomes 15.95
+46.56 m becomes 31.45
+13.99 m becomes 9.45
+Now, convert the following measurement: 41.76 m",28.21,Decimal Math
+d52d0c62,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+18.69 m becomes 22.05
+24.31 m becomes 28.68
+48.14 m becomes 56.79
+48.74 m becomes 57.50
+Now, convert the following measurement: 15.37 m",18.13,Decimal Math
+d5400bdd,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+28.1 m becomes 33.06
+37.37 m becomes 43.97
+5.56 m becomes 6.54
+Now, convert the following measurement: 40.52 m",47.67,Decimal Math
+d546fd90,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+^^\?? = %%
+?<+:` = }?}^
+:?+?^ = }^?%
+Now, determine the result for: ]?\:<",\]@,Symbol/Keyboard Shift
+d547f717,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11100000 -> 00001110
+00101000 -> 00000010
+10010100 -> 00001001
+10100100 -> 00001010
+10001010 -> 00001000
+10011101 -> 10001001
+01100101 -> 10000110
+00001111 -> 10000000
+
+Now, determine the output for: 00000010",00000000,Binary Logic
+d54f5b26,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 4.44s, distance = 183.6 m
+For t = 4.9s, distance = 223.62 m
+For t = 1.94s, distance = 35.05 m
+For t = 1.93s, distance = 34.69 m
+For t = 4.33s, distance = 174.62 m
+Now, determine the falling distance for t = 4.71s given d = 0.5*g*t^2.",206.61,Decimal Math
+d556f501,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+20.11 m becomes 30.07
+9.56 m becomes 14.30
+24.26 m becomes 36.28
+9.06 m becomes 13.55
+16.36 m becomes 24.47
+Now, convert the following measurement: 37.8 m",56.53,Decimal Math
+d5602cc5,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+[[*#\ = %{!\
+)[-## = {%
+[)-%# = #{
+Now, determine the result for: {<-#(",(%,Symbol/Keyboard Shift
+d566ff0e,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+43.26 m becomes 26.78
+35.16 m becomes 21.76
+5.67 m becomes 3.51
+11.19 m becomes 6.93
+Now, convert the following measurement: 28.18 m",17.44,Decimal Math
+d56a1b4c,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+&&]{> = "":]
+>&*%| = &/{{
+$!]$& = /$
+Now, determine the result for: %&#$>","{/""",Symbol/Keyboard Shift
+d56a5588,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+5.03 m becomes 7.17
+17.79 m becomes 25.34
+41.59 m becomes 59.25
+Now, convert the following measurement: 20.86 m",29.72,Decimal Math
+d570c63b,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+54 -> LIV
+34 -> XXXIV
+63 -> LXIII
+Now, write the number 70 in the Wonderland numeral system.",LXX,Roman Numerals
+d57d85e1,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+pmeigbcc kxnio uhb ofmq cuxmy -> princess found the dark story
+qielhu cunoebc fsxtb kxmbcu -> knight studies above forest
+mfsseu edfleibc ibfm dxniufei -> rabbit imagines near mountain
+Now, decrypt the following text: gfu edfleibc demmxm",cat imagines mirror,Text Cipher
+d58269de,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+48 -> XLVIII
+32 -> XXXII
+33 -> XXXIII
+Now, write the number 66 in the Wonderland numeral system.",LXVI,Roman Numerals
+d582c492,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11110010 -> 10111110
+10100101 -> 01010110
+11110011 -> 10111110
+01111111 -> 11111111
+11000000 -> 11111001
+01110010 -> 10101110
+11010001 -> 00111111
+11011000 -> 01011011
+11101110 -> 00111101
+10111111 -> 11111111
+
+Now, determine the output for: 10010101",00010111,Binary Logic
+d58f81ad,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+92 -> XCII
+21 -> XXI
+56 -> LVI
+100 -> C
+Now, write the number 55 in the Wonderland numeral system.",LV,Roman Numerals
+d59bfd5f,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+rlfjp bprvm fy oiyvpblryv -> alice reads in wonderland
+huppy vbprqm kcp mfldpb zibpmk -> queen dreams the silver forest
+kcp abfxck crkkpb vbprqm -> the bright hatter dreams
+kcp qrxfjrl wfyx mppm -> the magical king sees
+Now, decrypt the following text: gbfyjpmm peglibpm fymfvp dfllrxp",princess explores inside village,Text Cipher
+d5a03a2e,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+?{+&% = @/^
+!?)>^ = &
+@{`&/ = ?!{
+^{`?? = &>
+Now, determine the result for: """")&&",>>,Symbol/Keyboard Shift
+d5a28743,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10100100 -> 00000000
+01000000 -> 00000000
+01001101 -> 00000010
+01100100 -> 00010000
+00111111 -> 10001111
+01011101 -> 00000110
+10010110 -> 00000001
+
+Now, determine the output for: 00101110",00000011,Binary Logic
+d5aa5564,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+31*11 = 41
+63\23 = 40
+55\84 = 29
+11+58 = 638
+23\68 = 45
+Now, determine the result for: 30*16",45,Integer Math
+d5ad5106,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+78 -> LXXVIII
+56 -> LVI
+77 -> LXXVII
+96 -> XCVI
+26 -> XXVI
+Now, write the number 38 in the Wonderland numeral system.",XXXVIII,Roman Numerals
+d5bf6bb9,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+5 -> V
+89 -> LXXXIX
+89 -> LXXXIX
+2 -> II
+68 -> LXVIII
+Now, write the number 99 in the Wonderland numeral system.",XCIX,Roman Numerals
+d5c5d624,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11101011 -> 01011111
+00111101 -> 11101001
+10100101 -> 00101111
+01100011 -> 00011011
+11001101 -> 01101111
+00000001 -> 00001000
+00110110 -> 10110001
+11110011 -> 10011111
+10010100 -> 10100110
+01110010 -> 10010011
+
+Now, determine the output for: 00001010",01010000,Binary Logic
+d5db7182,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+gjyzw svwagz xvhzmau -> mouse dreams crystal
+mkw aqxfwqm xam fgaofqwz -> the ancient cat imagines
+mkw bfzw kammwv zmysfwz -> the wise hatter studies
+gjyzw bvfmwz fqzfsw zxkjju -> mouse writes inside school
+Now, decrypt the following text: myvmuw wdcujvwz mkw savl gac",turtle explores the dark map,Text Cipher
+d5e5d7e1,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+22.49 m becomes 20.55
+7.76 m becomes 7.09
+46.57 m becomes 42.56
+38.16 m becomes 34.87
+28.41 m becomes 25.96
+Now, convert the following measurement: 7.39 m",6.75,Decimal Math
+d5f4c3a9,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 3.94s, distance = 58.89 m
+For t = 1.97s, distance = 14.72 m
+For t = 3.78s, distance = 54.2 m
+For t = 4.2s, distance = 66.92 m
+Now, determine the falling distance for t = 4.79s given d = 0.5*g*t^2.",87.04,Decimal Math
+d600988d,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+<^*'"" = \\:
+!""+""< = ''`
+<|-""` = -|!
+|:*:< = |!:!
+`!+"": = '\""
+Now, determine the result for: }:-\}",-<|,Symbol/Keyboard Shift
+d61269a7,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.36s, distance = 6.83 m
+For t = 1.94s, distance = 13.9 m
+For t = 4.14s, distance = 63.29 m
+For t = 2.7s, distance = 26.92 m
+Now, determine the falling distance for t = 4.82s given d = 0.5*g*t^2.",85.79,Decimal Math
+d6187157,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+10101001 -> 01001010
+01001011 -> 00010100
+01100111 -> 00001110
+11100110 -> 00001100
+01010100 -> 10100000
+01110100 -> 10100000
+01010110 -> 10100100
+
+Now, determine the output for: 11101100",01001000,Binary Logic
+d61d6d58,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+13 -> XIII
+3 -> III
+94 -> XCIV
+Now, write the number 61 in the Wonderland numeral system.",LXI,Roman Numerals
+d61f4e24,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.71s, distance = 16.21 m
+For t = 2.35s, distance = 30.62 m
+For t = 2.02s, distance = 22.62 m
+For t = 3.35s, distance = 62.22 m
+Now, determine the falling distance for t = 4.29s given d = 0.5*g*t^2.",102.03,Decimal Math
+d623e937,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11100101 -> 00111101
+10001000 -> 01110111
+10100001 -> 01110101
+11111000 -> 01111111
+01101010 -> 01011101
+00110101 -> 00101110
+01101111 -> 10001101
+10001110 -> 00010111
+00100111 -> 00001101
+
+Now, determine the output for: 10000011",01010111,Binary Logic
+d6280b68,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.08s, distance = 3.64 m
+For t = 3.21s, distance = 32.2 m
+For t = 4.6s, distance = 66.12 m
+For t = 3.19s, distance = 31.8 m
+For t = 4.06s, distance = 51.51 m
+Now, determine the falling distance for t = 4.57s given d = 0.5*g*t^2.",65.26,Decimal Math
+d62cf15d,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.07s, distance = 34.49 m
+For t = 2.52s, distance = 51.12 m
+For t = 4.64s, distance = 173.31 m
+For t = 1.66s, distance = 22.18 m
+Now, determine the falling distance for t = 3.41s given d = 0.5*g*t^2.",93.6,Decimal Math
+d631af8f,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+90 -> XC
+79 -> LXXIX
+44 -> XLIV
+83 -> LXXXIII
+Now, write the number 57 in the Wonderland numeral system.",LVII,Roman Numerals
+d63c1fb0,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+""""+:| = """":|
+?<+<> = ?<<>
+??-:& = |?
+?&+>{ = ?&>{
+:|+%& = :|%&
+Now, determine the result for: ""|+""%","""|""%",Symbol/Keyboard Shift
+d64151c0,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+25.65 m becomes 20.59
+47.25 m becomes 37.94
+35.61 m becomes 28.59
+35.67 m becomes 28.64
+20.05 m becomes 16.10
+Now, convert the following measurement: 13.28 m",10.66,Decimal Math
+d64a6578,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+58{12 = 697
+27{69 = 1864
+76?86 = ?10
+Now, determine the result for: 75{35",2626,Integer Math
+d662a4c4,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+7.11 m becomes 7.27
+5.83 m becomes 5.96
+34.07 m becomes 34.81
+40.89 m becomes 41.78
+Now, convert the following measurement: 13.85 m",14.15,Decimal Math
+d662e6ef,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+57 -> LVII
+58 -> LVIII
+68 -> LXVIII
+96 -> XCVI
+Now, write the number 12 in the Wonderland numeral system.",XII,Roman Numerals
+d66ea753,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 2.42s, distance = 46.21 m
+For t = 3.42s, distance = 92.29 m
+For t = 2.61s, distance = 53.75 m
+For t = 2.28s, distance = 41.02 m
+Now, determine the falling distance for t = 2.09s given d = 0.5*g*t^2.",34.46,Decimal Math
+d67cbe5f,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+>^*(' = >(?@
+(^+/? = ^}
+@}*'} = ''>)
+^'-}{ = -?(
+)(*?? = (@>/
+Now, determine the result for: ?)-)@",'@,Symbol/Keyboard Shift
+d67d6687,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+44 -> XLIV
+81 -> LXXXI
+5 -> V
+76 -> LXXVI
+Now, write the number 19 in the Wonderland numeral system.",XIX,Roman Numerals
+d67f28ad,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+32#89 = 120
+41\97 = 56
+28#56 = 83
+88\24 = 64
+Now, determine the result for: 68#64",131,Integer Math
+d682aabd,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+qozfieo fpkvq ae owvip -> student draws in tower
+nael imjuwpiq kpwzef xkqoui -> king explores around castle
+jpaexiqq rwzef kbwdi rwpiqo -> princess found above forest
+oti xuidip kuaxi faqxwdipq -> the clever alice discovers
+vackpf faqxwdipq eikp qxtwwu -> wizard discovers near school
+Now, decrypt the following text: oti hklaxku nael xpikoiq",the magical king creates,Text Cipher
+d6844056,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+01101010 -> 00000110
+10000100 -> 00001000
+10011010 -> 00001001
+01100010 -> 00000110
+00110110 -> 00000011
+01101001 -> 00000110
+11010010 -> 00001101
+01001110 -> 00000100
+00010010 -> 00000001
+
+Now, determine the output for: 10110001",00001011,Binary Logic
+d68daa97,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00100101 -> 01011001
+10101011 -> 10011010
+11100010 -> 00011000
+01011100 -> 11010111
+00000010 -> 00100000
+00000111 -> 01110001
+11011110 -> 11010111
+
+Now, determine the output for: 11100110",01011001,Binary Logic
+d691d4f5,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.77s, distance = 22.52 m
+For t = 2.2s, distance = 34.79 m
+For t = 2.66s, distance = 50.85 m
+For t = 4.9s, distance = 172.57 m
+Now, determine the falling distance for t = 3.33s given d = 0.5*g*t^2.",79.7,Decimal Math
+d6938f81,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+19 -> XIX
+4 -> IV
+49 -> XLIX
+79 -> LXXIX
+15 -> XV
+Now, write the number 91 in the Wonderland numeral system.",XCI,Roman Numerals
+d695e2b2,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+47.73 m becomes 55.11
+46.54 m becomes 53.73
+29.06 m becomes 33.55
+Now, convert the following measurement: 36.26 m",41.87,Decimal Math
+d696e9f4,"In Alice's Wonderland, a secret unit conversion is applied to measurements. For example:
+5.39 m becomes 4.38
+22.98 m becomes 18.67
+23.64 m becomes 19.20
+43.23 m becomes 35.12
+Now, convert the following measurement: 15.87 m",12.89,Decimal Math
+d697ceed,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+qwmgr lurqvy phr geweubkw beuryp -> alice dreams the colorful forest
+phr ypuqxzr ypklrxp lurqvy -> the strange student dreams
+qwmgr lurqvy beuryp -> alice dreams forest
+Now, decrypt the following text: hqppru lmygeoruy phr lqut akffwr",hatter discovers the dark puzzle,Text Cipher
+d6a2e332,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+29`06 = 23
+86%24 = 5582
+19%13 = 0282
+18%92 = 8432
+32`19 = `86
+Now, determine the result for: 11%62",582,Integer Math
+d6b2525a,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.64s, distance = 7.76 m
+For t = 2.91s, distance = 24.43 m
+For t = 4.34s, distance = 54.35 m
+Now, determine the falling distance for t = 4.7s given d = 0.5*g*t^2.",63.74,Decimal Math
+d6b9970a,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+pimhwn moshmitg nwt cjtytk zenmei -> knight imagines the clever potion
+ntscwtk rejjeqg ckxgnsj -> teacher follows crystal
+csn moshmitg nwkebhw csgnjt -> cat imagines through castle
+csn lktsog biltk ysjjtx -> cat dreams under valley
+Now, decrypt the following text: ksvvmn rejjeqg mi mgjsil",rabbit follows in island,Text Cipher
+d6baf5e6,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+64-01 = 63
+73+48 = 221
+65-42 = 23
+21-72 = -51
+78-25 = 53
+Now, determine the result for: 87*69",7847,Integer Math
+d6be4244,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+33 -> XXXIII
+69 -> LXIX
+28 -> XXVIII
+Now, write the number 30 in the Wonderland numeral system.",XXX,Roman Numerals
+d6be4b0e,"In Alice's Wonderland, the gravitational constant has been secretly changed. Here are some example observations:
+For t = 1.3s, distance = 16.13 m
+For t = 2.48s, distance = 58.69 m
+For t = 2.25s, distance = 48.31 m
+Now, determine the falling distance for t = 2.8s given d = 0.5*g*t^2.",74.81,Decimal Math
+d6c03e21,"In Alice's Wonderland, a secret set of transformation rules is applied to equations. Below are a few examples:
+`#+(' = `#('
+&'+'( = &''(
+$!+(! = $!(!
+':*$$ = #[!&
+Now, determine the result for: &(+`#",&(`#,Symbol/Keyboard Shift
+d6cd7d14,"In Alice's Wonderland, secret encryption rules are used on text. Here are some examples:
+muty xtukbw uiwuyb ehtybi -> bird writes inside garden
+kgtklb zpllpxw sgfflb -> turtle follows puzzle
+kbhavbt zpgiy kvb wbatbk wbatbk -> teacher found the secret secret
+kvb agtupgw kgtklb wbbw -> the curious turtle sees
+muty wbbw kvb xuwb ktbhwgtb -> bird sees the wise treasure
+Now, decrypt the following text: wkgybik zpllpxw nbwwheb",student follows message,Text Cipher
+d6ce6010,"In Alice's Wonderland, numbers are secretly converted into a different numeral system. Some examples are given below:
+54 -> LIV
+46 -> XLVI
+14 -> XIV
+77 -> LXXVII
+28 -> XXVIII
+Now, write the number 82 in the Wonderland numeral system.",LXXXII,Roman Numerals
+d6ceda8e,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+11000110 -> 01110001
+10011001 -> 01000110
+11010011 -> 10010100
+10100011 -> 10001000
+00100010 -> 11001000
+01100001 -> 01111000
+11101010 -> 11111010
+11111101 -> 11011111
+01011001 -> 01110110
+00010100 -> 10000101
+
+Now, determine the output for: 00010110",01000101,Binary Logic
+d6e5cd59,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00001000 -> 11101111
+10110100 -> 10010111
+00011111 -> 00000001
+11100001 -> 01111101
+00100111 -> 01110001
+10110011 -> 01011001
+00110001 -> 11011101
+11000010 -> 11111011
+01110001 -> 01011101
+
+Now, determine the output for: 01001000",01101111,Binary Logic
+d6e6f8b5,"In Alice's Wonderland, a secret bit manipulation rule transforms 8-bit binary numbers. The transformation involves operations like bit shifts, rotations, XOR, AND, OR, NOT, and possibly majority or choice functions.
+
+Here are some examples of input -> output:
+00101111 -> 11100000
+10001011 -> 01100001
+00101101 -> 10100000
+00010010 -> 01000000
+00010100 -> 10000000
+10100001 -> 00100001
+11101100 -> 10000001
+10100111 -> 11100001
+10001001 -> 00100001
+00100101 -> 10100000
+
+Now, determine the output for: 11100111",11100001,Binary Logic
